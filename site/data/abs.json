@@ -1,14 +1,56 @@
 {
- "generated": "2026-12-04 13:06",
+ "generated": "2026-12-05 02:52",
  "eval_window": [
-  "2026-08-06",
-  "2026-12-04"
+  "2026-08-07",
+  "2026-12-05"
  ],
  "issue_window": [
-  "2026-11-04",
-  "2026-12-04"
+  "2026-11-05",
+  "2026-12-05"
  ],
  "rows": [
+  {
+   "spc": "에스프로젝트에이치스틸",
+   "kind": "ABSTB",
+   "series": "제8-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-08-06"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-05",
+   "maturity": "2027-03-05",
+   "days": 90,
+   "amount": 1250.0,
+   "arranger": "신한은행",
+   "asset_manager": "신한은행",
+   "supports": [
+    {
+     "company": "신한은행",
+     "summary": "매입확약·신용공여",
+     "detail": "㈜신한은행의 신용공여어음 매입 의무로 통제"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "대출채권 유동화(CDO)",
+   "asset": "대출채권 (차주 : 현대제철㈜)",
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "NICE",
+     "url": "https://www.nicerating.com/common/fileDown.do?docId=130580c5-d8b5-4b29-8c9b-da3db36c1abc"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
   {
    "spc": "히어로즈에이치엠",
    "kind": "ABSTB",
@@ -39,6 +81,318 @@
     {
      "agency": "NICE",
      "url": "https://www.nicerating.com/common/fileDown.do?docId=86cc0928-436c-437d-83c1-a52f081dfa0c"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABCP",
+   "series": "제4-5회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-12-03",
+   "days": 364,
+   "amount": 3.67,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABCP",
+   "series": "제4-4회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-09-10",
+   "days": 280,
+   "amount": 1.12,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABCP",
+   "series": "제4-3회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-06-04",
+   "days": 182,
+   "amount": 200.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABCP",
+   "series": "제4-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-04-05",
+   "days": 122,
+   "amount": 1450.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABCP",
+   "series": "제4-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-09",
+   "days": 95,
+   "amount": 700.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "하나베스트제2차",
+   "kind": "ABSTB",
+   "series": "제2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2026-12-07",
+   "days": 3,
+   "amount": 500.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=y8ogyQ1qT%40J1YVyfVcogw9SzRe0Vnk..eeUQZDVEWMk%3D&encSvcSeqNo=n2oNhLW2td69vlJ77MFf.g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239743&compNm=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-21.pdf&fileTitle=%ED%95%98%EB%82%98%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%A0%9C2%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -286,6 +640,48 @@
    }
   },
   {
+   "spc": "울산강동리조트제삼차",
+   "kind": "ABSTB",
+   "series": "제10회차",
+   "grade": "A2",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A2",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-04",
+   "days": 90,
+   "amount": 41.0,
+   "arranger": "한국투자증권",
+   "asset_manager": "한국투자증권",
+   "supports": [
+    {
+     "company": "롯데건설",
+     "summary": "사모사채 인수확약·자금보충·채무인수",
+     "detail": "SPC에 대한 롯데건설(주)의 자금보충 및 기초자산 채무인수 의무"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "PF Loan",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-16.pdf&fileTitle=%EC%9A%B8%EC%82%B0%EA%B0%95%EB%8F%99%EB%A6%AC%EC%A1%B0%ED%8A%B8%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
    "spc": "와이케이포레제일차",
    "kind": "ABCP",
    "series": "제3-2회",
@@ -405,6 +801,105 @@
     {
      "agency": "한신평",
      "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261123-17.pdf&fileTitle=%EC%99%80%EC%9D%B4%EC%95%A4%EB%94%94%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261123"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "에이치씨디제십사차",
+   "kind": "ABSTB",
+   "series": "제49회차",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-03"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-04",
+   "days": 90,
+   "amount": 199.0,
+   "arranger": "DB증권",
+   "asset_manager": "DB증권",
+   "supports": [
+    {
+     "company": "한화임팩트",
+     "summary": "카드대금 참가",
+     "detail": "한화임팩트(주)의 카드대금 지급 의무"
+    },
+    {
+     "company": "현대카드",
+     "summary": "카드대금 참가",
+     "detail": "참가계약의 거래상대방으로서 현대카드(주)가 부담하는 제반 의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "매출채권 유동화",
+   "asset": "카드대금채권 등 참가계약에 따라 보유하는 제반 권리",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-13.pdf&fileTitle=%EC%97%90%EC%9D%B4%EC%B9%98%EC%94%A8%EB%94%94%EC%A0%9C%EC%8B%AD%EC%82%AC%EC%B0%A8&writedate=20261203"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "세븐스타즈알이에프제삼차",
+   "kind": "ABSTB",
+   "series": "제12회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-03"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2026-12-11",
+   "days": 7,
+   "amount": 280.0,
+   "arranger": "한국투자증권",
+   "asset_manager": "한국투자증권",
+   "supports": [
+    {
+     "company": "현대엔지니어링",
+     "summary": "연대보증",
+     "detail": "현대엔지니어링㈜의 연대보증"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "대출채권(자산유동화대출)",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=ntj7tffqijodsm8FBjKNzmlk80jSmbsLw5YrzJ2Gum8%3D&encSvcSeqNo=W9HnZhMiDxMSRRx288xJuw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235918&compNm=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-8.pdf&fileTitle=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -574,6 +1069,638 @@
    }
   },
   {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-6회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-12-03",
+   "days": 364,
+   "amount": 1.69,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-5회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-10-07",
+   "days": 307,
+   "amount": 2.1,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-4회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-09-06",
+   "days": 276,
+   "amount": 400.0,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-3회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-06-04",
+   "days": 182,
+   "amount": 200.0,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-05-06",
+   "days": 153,
+   "amount": 400.0,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리치맨제칠차",
+   "kind": "ABCP",
+   "series": "제4-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-04-05",
+   "days": 122,
+   "amount": 1000.0,
+   "arranger": "한양증권",
+   "asset_manager": "한양증권",
+   "supports": [],
+   "pf": "일반",
+   "deal_type": "정기예금 유동화",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=nUrobuHA5%400xliPzPI8%402PYUfzQz3bvPRR2SNtTGdq0%3D&encSvcSeqNo=qEV1Ib70jST9GYu.kxbAdQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=001268&compNm=%EB%A6%AC%EC%B9%98%EB%A7%A8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리버뷰제삼차",
+   "kind": "ABCP",
+   "series": "제4-4회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-12-01",
+   "days": 362,
+   "amount": 4.7,
+   "arranger": "유진투자증권",
+   "asset_manager": "유진투자증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=sqT9ehrCPxaRBkUCfQmhOmB.kPeIImd.vySYqagDOK0%3D&encSvcSeqNo=YVXD1tjDisQtzaQnDjGxKQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222038&compNm=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-15.pdf&fileTitle=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리버뷰제삼차",
+   "kind": "ABCP",
+   "series": "제4-3회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-09",
+   "days": 95,
+   "amount": 1300.0,
+   "arranger": "유진투자증권",
+   "asset_manager": "유진투자증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=sqT9ehrCPxaRBkUCfQmhOmB.kPeIImd.vySYqagDOK0%3D&encSvcSeqNo=YVXD1tjDisQtzaQnDjGxKQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222038&compNm=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-15.pdf&fileTitle=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리버뷰제삼차",
+   "kind": "ABCP",
+   "series": "제4-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-04-05",
+   "days": 122,
+   "amount": 800.0,
+   "arranger": "유진투자증권",
+   "asset_manager": "유진투자증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=sqT9ehrCPxaRBkUCfQmhOmB.kPeIImd.vySYqagDOK0%3D&encSvcSeqNo=YVXD1tjDisQtzaQnDjGxKQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222038&compNm=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-15.pdf&fileTitle=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "리버뷰제삼차",
+   "kind": "ABCP",
+   "series": "제4-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-06-03",
+   "days": 181,
+   "amount": 300.0,
+   "arranger": "유진투자증권",
+   "asset_manager": "유진투자증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=sqT9ehrCPxaRBkUCfQmhOmB.kPeIImd.vySYqagDOK0%3D&encSvcSeqNo=YVXD1tjDisQtzaQnDjGxKQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222038&compNm=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-15.pdf&fileTitle=%EB%A6%AC%EB%B2%84%EB%B7%B0%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "레티스제육차",
+   "kind": "ABCP",
+   "series": "제1-4회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-10-29",
+   "days": 329,
+   "amount": 1.05,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=z.gKBOr1u1Np8yvZiSVNq8P0Lne7P0qHvT5QPNKq8C8%3D&encSvcSeqNo=e.Jx6AQ2tS3q%40zhMIM1ZYA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240845&compNm=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-25.pdf&fileTitle=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "레티스제육차",
+   "kind": "ABCP",
+   "series": "제1-3회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-04-05",
+   "days": 122,
+   "amount": 500.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=z.gKBOr1u1Np8yvZiSVNq8P0Lne7P0qHvT5QPNKq8C8%3D&encSvcSeqNo=e.Jx6AQ2tS3q%40zhMIM1ZYA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240845&compNm=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-25.pdf&fileTitle=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "레티스제육차",
+   "kind": "ABCP",
+   "series": "제1-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-09-30",
+   "days": 300,
+   "amount": 2.27,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=z.gKBOr1u1Np8yvZiSVNq8P0Lne7P0qHvT5QPNKq8C8%3D&encSvcSeqNo=e.Jx6AQ2tS3q%40zhMIM1ZYA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240845&compNm=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-25.pdf&fileTitle=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "레티스제육차",
+   "kind": "ABCP",
+   "series": "제1-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-04",
+   "days": 90,
+   "amount": 1500.0,
+   "arranger": "부국증권",
+   "asset_manager": "부국증권",
+   "supports": [
+    {
+     "company": "하나은행",
+     "summary": "정기예금",
+     "detail": "(주)하나은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=z.gKBOr1u1Np8yvZiSVNq8P0Lne7P0qHvT5QPNKq8C8%3D&encSvcSeqNo=e.Jx6AQ2tS3q%40zhMIM1ZYA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240845&compNm=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-25.pdf&fileTitle=%EB%A0%88%ED%8B%B0%EC%8A%A4%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
    "spc": "럭키계백제일차",
    "kind": "ABSTB",
    "series": "2회차",
@@ -645,6 +1772,300 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=5PlENmXHyRVNE62gU1%40wRx%40pyQca5.UouY8Nl8A0txM%3D&encSvcSeqNo=6De6e.9MkUOw9yD63fzeyQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=229147&compNm=%EB%94%94%EC%95%8C%EC%A0%9C%EC%8B%AD%ED%8C%94%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-7회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-12-03",
+   "days": 364,
+   "amount": 0.64,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-6회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-11-05",
+   "days": 336,
+   "amount": 2.64,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-5회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-10-01",
+   "days": 301,
+   "amount": 1.06,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-4회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-09-07",
+   "days": 277,
+   "amount": 500.0,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-3회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-06-07",
+   "days": 185,
+   "amount": 200.0,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-05-06",
+   "days": 153,
+   "amount": 1000.0,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "드래곤라이트제십육차",
+   "kind": "ABCP",
+   "series": "제2-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-04-06",
+   "days": 123,
+   "amount": 500.0,
+   "arranger": "엔에이치투자증권",
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "우리은행",
+     "summary": "정기예금",
+     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -745,10 +2166,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-03"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-04",
    "maturity": "2027-01-04",
@@ -771,6 +2198,52 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=1UjcWED1b4UG24457WlppV7wjmzbxXblGOVgH8aGcQ8%3D&encSvcSeqNo=nFOQrNLmEBLwcVQPA0hKeQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240761&compNm=%EA%B8%80%EB%A1%9C%EC%97%90%EC%8A%A4%EC%8B%A0%EC%82%AC%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-10.pdf&fileTitle=%EA%B8%80%EB%A1%9C%EC%97%90%EC%8A%A4%EC%8B%A0%EC%82%AC&writedate=20261204"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "골든파크에스티",
+   "kind": "ABSTB",
+   "series": "제9회",
+   "grade": "A2",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A2",
+     "eval_date": "2026-12-03"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-04",
+   "maturity": "2027-03-04",
+   "days": 90,
+   "amount": 193.0,
+   "arranger": "키움증권",
+   "asset_manager": "키움증권",
+   "supports": [
+    {
+     "company": "롯데건설",
+     "summary": "자금보충·채무인수",
+     "detail": "롯데건설㈜의 자금보충(미이행시 채무인수) 의무"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "대출채권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=qFWSJp7Jm6f7CrPfEyHf0o2ROSg6xPs5NsQsCj3YNSM%3D&encSvcSeqNo=okg3G49fkPOXL4whTu9w2A%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=228988&compNm=%EA%B3%A8%EB%93%A0%ED%8C%8C%ED%81%AC%EC%97%90%EC%8A%A4%ED%8B%B0%28%EC%A3%BC%29"
     }
    ],
    "kofia": {
@@ -871,16 +2344,10 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-03"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-12-03"
     }
    ],
    "agencies": [
-    "한기평",
-    "한신평"
+    "한기평"
    ],
    "issue_date": "2026-12-03",
    "maturity": "2026-12-04",
@@ -888,25 +2355,15 @@
    "amount": 100.0,
    "arranger": "한국투자증권",
    "asset_manager": null,
-   "supports": [
-    {
-     "company": "삼성증권",
-     "summary": "RP 환매",
-     "detail": "삼성증권(주)의 환매조건부채권(RP) 환매대금 지급의무"
-    }
-   ],
+   "supports": [],
    "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "중소기업은행 MMT",
+   "deal_type": "MMT수익권 유동화",
+   "asset": "MMT수익권",
    "detail_source": "한기평",
    "reports": [
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=oD9FcDZ4k1.AWwo%40.TA%40BC6p9WkRWZx0kbcYfxxCNyo%3D&encSvcSeqNo=%40Z7fZmyVZ2vtpDbv28e8hg%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240803&compNm=%ED%82%A4%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9E%84%EC%A0%9C%EC%8B%AD%EC%9D%B4%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261203-15.pdf&fileTitle=%ED%82%A4%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9E%84%EC%A0%9C%EC%8B%AD%EC%9D%B4%EC%B0%A8&writedate=20261203"
     }
    ],
    "kofia": {
@@ -962,7 +2419,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1014,7 +2471,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1066,7 +2523,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1118,7 +2575,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1368,7 +2825,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1410,7 +2867,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1452,7 +2909,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1494,7 +2951,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1536,7 +2993,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1588,7 +3045,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1640,7 +3097,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1692,7 +3149,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1747,42 +3204,26 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-03"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-12-03"
     }
    ],
    "agencies": [
-    "한기평",
-    "한신평"
+    "한기평"
    ],
    "issue_date": "2026-12-03",
    "maturity": "2026-12-04",
    "days": 1,
    "amount": 100.0,
-   "arranger": "비엔케이투자증권",
+   "arranger": "BNK투자증권",
    "asset_manager": null,
-   "supports": [
-    {
-     "company": "미래에셋증권",
-     "summary": "RP 환매",
-     "detail": "미래에셋증권(주)의 환매조건부채권(RP) 환매대금 지급의무"
-    }
-   ],
+   "supports": [],
    "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "(주)아이엠뱅크 MMT",
+   "deal_type": "MMT수익권 유동화",
+   "asset": "MMT수익권",
    "detail_source": "한기평",
    "reports": [
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=bgKds4%409WBmDucquIGwALhidb7CEChMTkmD%4050nU3KY%3D&encSvcSeqNo=5onWWPVpiNXOHf2te1tHzw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240827&compNm=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EC%98%A4%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261203-25.pdf&fileTitle=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EC%98%A4%EC%B0%A8&writedate=20261203"
     }
    ],
    "kofia": {
@@ -1828,7 +3269,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1870,7 +3311,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -1912,7 +3353,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3577,7 +5018,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3629,7 +5070,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3681,7 +5122,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3723,7 +5164,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3780,7 +5221,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3832,7 +5273,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3874,7 +5315,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3916,7 +5357,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -3958,7 +5399,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -4000,7 +5441,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -4042,7 +5483,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -4413,7 +5854,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -11299,48 +12740,6 @@
    }
   },
   {
-   "spc": "에스프로젝트스필",
-   "kind": "ABSTB",
-   "series": "제4회차",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-08-06"
-    }
-   ],
-   "agencies": [
-    "한신평"
-   ],
-   "issue_date": "2026-11-29",
-   "maturity": "2026-12-29",
-   "days": 30,
-   "amount": 500.0,
-   "arranger": "신한은행",
-   "asset_manager": "신한은행",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "매입보장·신용공여",
-     "detail": "(주)신한은행의 유동화증권 매입보장(신용공여어음을 포함하여 SPC가 발행하는 유동화증권"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "신종자본증권",
-   "detail_source": "한신평",
-   "reports": [
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20260806-28.pdf&fileTitle=%EC%97%90%EC%8A%A4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%8A%A4%ED%95%84&writedate=20260806"
-    }
-   ],
-   "kofia": {
-    "status": "none"
-   }
-  },
-  {
    "spc": "노원제일차",
    "kind": "ABSTB",
    "series": "제17회차",
@@ -13672,7 +15071,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-27"
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
@@ -13703,7 +15102,7 @@
     },
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261127-33.pdf&fileTitle=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261127"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-8.pdf&fileTitle=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -23778,7 +25177,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-23"
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
@@ -23804,7 +25203,7 @@
    "reports": [
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261123-25.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261123"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -23822,7 +25221,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-23"
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
@@ -23848,7 +25247,7 @@
    "reports": [
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261123-25.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261123"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -23866,7 +25265,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-23"
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
@@ -23892,7 +25291,7 @@
    "reports": [
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261123-25.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261123"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -23910,7 +25309,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-23"
+     "eval_date": "2026-12-04"
     }
    ],
    "agencies": [
@@ -23936,7 +25335,7 @@
    "reports": [
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261123-25.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261123"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-11.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261204"
     }
    ],
    "kofia": {
@@ -49127,7 +50526,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-04"
+     "eval_date": "2026-12-03"
     }
    ],
    "agencies": [
@@ -49163,7 +50562,7 @@
     },
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-31.pdf&fileTitle=%EC%97%90%EC%9D%B4%EC%B9%98%EC%94%A8%EB%94%94%EC%A0%9C%EC%8B%AD%EC%82%AC%EC%B0%A8&writedate=20261104"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261204-13.pdf&fileTitle=%EC%97%90%EC%9D%B4%EC%B9%98%EC%94%A8%EB%94%94%EC%A0%9C%EC%8B%AD%EC%82%AC%EC%B0%A8&writedate=20261203"
     }
    ],
    "kofia": {
@@ -50163,1838 +51562,6 @@
    "kofia": {
     "rate": 4.0,
     "trade_date": "2026-11-05",
-    "source": "매출"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-6회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-11-03",
-   "days": 364,
-   "amount": 1.86,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-5회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-08-05",
-   "days": 274,
-   "amount": 1.73,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-4회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-06-08",
-   "days": 216,
-   "amount": 800.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-3회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-05-07",
-   "days": 184,
-   "amount": 100.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-02",
-   "days": 149,
-   "amount": 600.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "한솔제육십차",
-   "kind": "ABCP",
-   "series": "제6-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-02-15",
-   "days": 103,
-   "amount": 1000.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "신한은행",
-     "summary": "정기예금",
-     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=yFcXV1sC6lIb3Oyzb9iNuFvR6esN0KkxP1w7ZqPLCz4%3D&encSvcSeqNo=ZC3gW85nfz9oprpS4UVw4g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235019&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-24.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%9C%A1%EC%8B%AD%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.25,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "키스프라임제구차",
-   "kind": "ABSTB",
-   "series": "제1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-03"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2026-11-05",
-   "days": 1,
-   "amount": 100.0,
-   "arranger": "한국투자증권",
-   "asset_manager": null,
-   "supports": [
-    {
-     "company": "삼성증권",
-     "summary": "RP 환매",
-     "detail": "환매조건부채권 매도자인 삼성증권㈜의 신용도, 환매조건부채권 운용기간 등을 고려할 때 신용위험은 평가등급에 상응하는 수준"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "단기 특정금전신탁 수익권(운용대상 : 환매조건부채권)",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=3ff44877-e28a-4024-9da0-bc48082423a8"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=2ScRrIsG4Ks6zRRJ26yDWS9YzsYfoQb%40fY%404BZWA6uw%3D&encSvcSeqNo=AZUZrCarUZulTeNewJQ2IA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240550&compNm=%ED%82%A4%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9E%84%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "status": "none"
-   }
-  },
-  {
-   "spc": "키스비케이제육차",
-   "kind": "ABSTB",
-   "series": "제17회",
-   "grade": "A2",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A2",
-     "eval_date": "2026-11-03"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A2",
-     "eval_date": "2026-11-30"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-02-24",
-   "days": 112,
-   "amount": 732.0,
-   "arranger": "한국투자증권",
-   "asset_manager": "한국투자증권",
-   "supports": [
-    {
-     "company": "현대카드",
-     "summary": "카드대금 참가",
-     "detail": "참가계약 거래상대방인 현대카드㈜ 및 롯데카드㈜의 신용도"
-    },
-    {
-     "company": "롯데카드",
-     "summary": "카드대금 참가",
-     "detail": "참가계약 거래상대방인 현대카드㈜ 및 롯데카드㈜의 신용도"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "카드대금채권 유동화",
-   "asset": "카드대금채권 참가계약에 따른 참가권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=8KRUQeugeH%409s1c4AAi01WTXAl2sdmUM5XTEEOPvyVY%3D&encSvcSeqNo=4vN4pcgfjOwfZjEAdER%40iQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=214444&compNm=%ED%82%A4%EC%8A%A4%EB%B9%84%EC%BC%80%EC%9D%B4%EC%A0%9C%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261130-10.pdf&fileTitle=%ED%82%A4%EC%8A%A4%EB%B9%84%EC%BC%80%EC%9D%B4%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261130"
-    }
-   ],
-   "kofia": {
-    "status": "none"
-   }
-  },
-  {
-   "spc": "케이아이에스안심제십일차",
-   "kind": "ABCP",
-   "series": "제1회",
-   "grade": "A2-",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A2-",
-     "eval_date": "2026-11-03"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A2-",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-11-03",
-   "days": 364,
-   "amount": 200.0,
-   "arranger": "한국투자증권",
-   "asset_manager": "한국투자증권",
-   "supports": [
-    {
-     "company": "에스지씨에너지",
-     "summary": "사모사채 인수확약·자금보충·채무인수",
-     "detail": "SPC에 대한 에스지씨에너지(주) 등의 자금보충 및 미이행시 기초자산 채무인수 의무"
-    }
-   ],
-   "pf": "PF",
-   "deal_type": "PF Loan 유동화",
-   "asset": "대출채권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=ZZWcvN8y9xsMiYr1tl7ILXr%408sWL.oWAbi.7xsK9vMo%3D&encSvcSeqNo=zCxkvzGHxhJbnLTXD4HRGQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240536&compNm=%EC%BC%80%EC%9D%B4%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%95%88%EC%8B%AC%EC%A0%9C%EC%8B%AD%EC%9D%BC%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-5.pdf&fileTitle=%EC%BC%80%EC%9D%B4%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%95%88%EC%8B%AC%EC%A0%9C%EC%8B%AD%EC%9D%BC%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 5.8,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "원큐제삼차",
-   "kind": "ABCP",
-   "series": "제4-4회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-07",
-   "days": 337,
-   "amount": 1.67,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "하나은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜하나은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜하나은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=5a973c50-1eb9-49f8-933f-76bf0fa9bee7"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=J.FxlsWrTM%405fNQjqV%4071krDMlTGY3GHPGvZimsrcwA%3D&encSvcSeqNo=StxE317f75CcF.FbNyjfuQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=209841&compNm=%EC%9B%90%ED%81%90%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "원큐제삼차",
-   "kind": "ABCP",
-   "series": "제4-3회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-09-06",
-   "days": 306,
-   "amount": 1500.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "하나은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜하나은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜하나은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=5a973c50-1eb9-49f8-933f-76bf0fa9bee7"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=J.FxlsWrTM%405fNQjqV%4071krDMlTGY3GHPGvZimsrcwA%3D&encSvcSeqNo=StxE317f75CcF.FbNyjfuQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=209841&compNm=%EC%9B%90%ED%81%90%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "원큐제삼차",
-   "kind": "ABCP",
-   "series": "제4-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-09",
-   "days": 156,
-   "amount": 100.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "하나은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜하나은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜하나은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=5a973c50-1eb9-49f8-933f-76bf0fa9bee7"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=J.FxlsWrTM%405fNQjqV%4071krDMlTGY3GHPGvZimsrcwA%3D&encSvcSeqNo=StxE317f75CcF.FbNyjfuQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=209841&compNm=%EC%9B%90%ED%81%90%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "원큐제삼차",
-   "kind": "ABCP",
-   "series": "제4-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-02-05",
-   "days": 93,
-   "amount": 900.0,
-   "arranger": "한양증권",
-   "asset_manager": "한양증권",
-   "supports": [
-    {
-     "company": "하나은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜하나은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜하나은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=5a973c50-1eb9-49f8-933f-76bf0fa9bee7"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=J.FxlsWrTM%405fNQjqV%4071krDMlTGY3GHPGvZimsrcwA%3D&encSvcSeqNo=StxE317f75CcF.FbNyjfuQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=209841&compNm=%EC%9B%90%ED%81%90%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "우리행복제4차",
-   "kind": "ABCP",
-   "series": "제5-3회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-15",
-   "days": 345,
-   "amount": 4.44,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Dcs2by6UhHwFN8vWzP7jJK9bPzu%40xZMjGXRbp6UPFyQ%3D&encSvcSeqNo=hl97CKYJgCugRdea8BhudQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=228071&compNm=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-38.pdf&fileTitle=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "우리행복제4차",
-   "kind": "ABCP",
-   "series": "제5-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-06-04",
-   "days": 212,
-   "amount": 700.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Dcs2by6UhHwFN8vWzP7jJK9bPzu%40xZMjGXRbp6UPFyQ%3D&encSvcSeqNo=hl97CKYJgCugRdea8BhudQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=228071&compNm=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-38.pdf&fileTitle=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "우리행복제4차",
-   "kind": "ABCP",
-   "series": "제5-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-05",
-   "days": 152,
-   "amount": 1700.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "(주)우리은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Dcs2by6UhHwFN8vWzP7jJK9bPzu%40xZMjGXRbp6UPFyQ%3D&encSvcSeqNo=hl97CKYJgCugRdea8BhudQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=228071&compNm=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-38.pdf&fileTitle=%EC%9A%B0%EB%A6%AC%ED%96%89%EB%B3%B5%EC%A0%9C4%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "우리사랑제3차",
-   "kind": "ABCP",
-   "series": "제7-2회차",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-15",
-   "days": 345,
-   "amount": 6.38,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환의무자인 ㈜우리은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=18768919-bfa8-4324-bcdd-f9a9d29f6143"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-39.pdf&fileTitle=%EC%9A%B0%EB%A6%AC%EC%82%AC%EB%9E%91%EC%A0%9C3%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "우리사랑제3차",
-   "kind": "ABCP",
-   "series": "제7-1회차",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-08",
-   "days": 155,
-   "amount": 2400.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환의무자인 ㈜우리은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=18768919-bfa8-4324-bcdd-f9a9d29f6143"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-39.pdf&fileTitle=%EC%9A%B0%EB%A6%AC%EC%82%AC%EB%9E%91%EC%A0%9C3%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.3,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "엠에스가넷제일차",
-   "kind": "ABSTB",
-   "series": "제1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2026-11-05",
-   "days": 1,
-   "amount": 100.0,
-   "arranger": "미래에셋증권",
-   "asset_manager": null,
-   "supports": [
-    {
-     "company": "삼성증권",
-     "summary": "RP 환매",
-     "detail": "환매조건부채권 매도자인 삼성증권㈜의 신용도, 환매조건부채권 운용기간 등을 고려할 때 신용위험은 평가등급에 상응하는 수준"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "단기 특정금전신탁 수익권(운용대상 : 환매조건부채권)",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=64cc4e5b-7fce-4c48-92e9-6f42389f3364"
-    }
-   ],
-   "kofia": {
-    "status": "none"
-   }
-  },
-  {
-   "spc": "엔투비전제일차",
-   "kind": "ABSTB",
-   "series": "제1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-03"
-    }
-   ],
-   "agencies": [
-    "NICE"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-02-04",
-   "days": 92,
-   "amount": 1000.0,
-   "arranger": "엔에이치투자증권",
-   "asset_manager": "엔에이치투자증권",
-   "supports": [
-    {
-     "company": "롯데카드",
-     "summary": "신용도 연계",
-     "detail": "대출원리금 상환의무를 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-    },
-    {
-     "company": "엔에이치투자증권",
-     "summary": "매입보장",
-     "detail": "엔에이치투자증권㈜의 유동화증권 매입보장의무로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "대출채권 유동화(CDO)",
-   "asset": "대출채권 (차주 : 롯데카드㈜)",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=d88e5f0f-cd7c-49f7-8843-828814986407"
-    }
-   ],
-   "kofia": {
-    "rate": 4.17,
-    "trade_date": "2026-11-04",
-    "source": "매출"
-   }
-  },
-  {
-   "spc": "아이에스엔제일차",
-   "kind": "ABCP",
-   "series": "제1-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-11-03",
-   "days": 364,
-   "amount": 2000.0,
-   "arranger": "BNK투자증권",
-   "asset_manager": "BNK투자증권",
-   "supports": [
-    {
-     "company": "중국은행",
-     "summary": "통화스왑계약",
-     "detail": "중국은행㈜서울지점과의 통화스왑계약"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=8ffffa50-1812-474a-ab7f-c2ffae0eedda"
-    },
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=N66nFL%40agcztdaFJMukC%40yelXso%40PTzQS8J%40LLd6v2g%3D&encSvcSeqNo=GUiByz2lMlXtHkJwNPNfaQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240569&compNm=%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%97%94%EC%A0%9C%EC%9D%BC%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.75,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "볼록제일차",
-   "kind": "ABCP",
-   "series": "제1회",
-   "grade": "A2-",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A2-",
-     "eval_date": "2026-11-03"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A2-",
-     "eval_date": "2026-11-03"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-05-07",
-   "days": 184,
-   "amount": 200.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
-   "supports": [
-    {
-     "company": "에스지씨에너지",
-     "summary": "사모사채 인수확약·자금보충·채무인수",
-     "detail": "SPC에 대한 에스지씨에너지(주)의 자금보충 및 미이행시 기초자산 채무인수 의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO",
-   "asset": "대출채권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=cIez%40lf2YD4LKGTt64SDwTxoXptebNLh%404H1FF0AsEA%3D&encSvcSeqNo=Y%40nER1rKFxhMfuy6qRe5GA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240525&compNm=%EB%B3%BC%EB%A1%9D%EC%A0%9C%EC%9D%BC%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261103-10.pdf&fileTitle=%EB%B3%BC%EB%A1%9D%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261103"
-    }
-   ],
-   "kofia": {
-    "rate": 6.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "드래곤타이거",
-   "kind": "ABCP",
-   "series": "제5-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-01",
-   "days": 331,
-   "amount": 6.3,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜우리은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=dfd1fd1d-9ba0-4405-ba53-2c731bb92ebf"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-17.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%ED%83%80%EC%9D%B4%EA%B1%B0&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "드래곤타이거",
-   "kind": "ABCP",
-   "series": "제5-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-06",
-   "days": 153,
-   "amount": 2400.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
-   "supports": [
-    {
-     "company": "우리은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜우리은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=dfd1fd1d-9ba0-4405-ba53-2c731bb92ebf"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-17.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%ED%83%80%EC%9D%B4%EA%B1%B0&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "드래곤라이트제일차",
-   "kind": "ABCP",
-   "series": "제2-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-01",
-   "days": 331,
-   "amount": 6.42,
-   "arranger": "엔에이치투자증권",
-   "asset_manager": "엔에이치투자증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜국민은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜국민은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=2226a79e-4c6d-4507-8fbb-8b155ebe654d"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-30.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "드래곤라이트제일차",
-   "kind": "ABCP",
-   "series": "제2-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-09",
-   "days": 156,
-   "amount": 2400.0,
-   "arranger": "엔에이치투자증권",
-   "asset_manager": "엔에이치투자증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜국민은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜국민은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=2226a79e-4c6d-4507-8fbb-8b155ebe654d"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-30.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "뉴빌리지나인제일차",
-   "kind": "ABSTB",
-   "series": "제1회차",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-02"
-    }
-   ],
-   "agencies": [
-    "NICE"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2026-12-04",
-   "days": 30,
-   "amount": 360.0,
-   "arranger": "메리츠증권",
-   "asset_manager": "메리츠증권",
-   "supports": [
-    {
-     "company": "메리츠증권",
-     "summary": "사모사채 인수확약",
-     "detail": "메리츠증권㈜의 사모사채 인수 확약으로 통제"
-    }
-   ],
-   "pf": "PF",
-   "deal_type": "Project Finance 유동화",
-   "asset": "PF대출채권 및 부수담보권 (차주 : ㈜디케이마포홀딩스)",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=24890605-f757-43a4-94dc-bba09505a41c"
-    }
-   ],
-   "kofia": {
-    "rate": 3.7,
-    "trade_date": "2026-11-04",
-    "source": "매출"
-   }
-  },
-  {
-   "spc": "국민행복제7차",
-   "kind": "ABCP",
-   "series": "제6-3회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-24"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-09-10",
-   "days": 310,
-   "amount": 2.64,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "(주)국민은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=oXk2bCg0vQdltCzUx2aY.f1.QX8hQkzxcVYSwrFAglc%3D&encSvcSeqNo=o3rvzy1j50kr%401saBPJCBQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=227938&compNm=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261124-26.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8&writedate=20261124"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "국민행복제7차",
-   "kind": "ABCP",
-   "series": "제6-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-24"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-06-14",
-   "days": 222,
-   "amount": 1200.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "(주)국민은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=oXk2bCg0vQdltCzUx2aY.f1.QX8hQkzxcVYSwrFAglc%3D&encSvcSeqNo=o3rvzy1j50kr%401saBPJCBQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=227938&compNm=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261124-26.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8&writedate=20261124"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "국민행복제7차",
-   "kind": "ABCP",
-   "series": "제6-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-24"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-03-15",
-   "days": 131,
-   "amount": 1200.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "(주)국민은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=oXk2bCg0vQdltCzUx2aY.f1.QX8hQkzxcVYSwrFAglc%3D&encSvcSeqNo=o3rvzy1j50kr%401saBPJCBQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=227938&compNm=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261124-26.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C7%EC%B0%A8&writedate=20261124"
-    }
-   ],
-   "kofia": {
-    "rate": 4.4,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "국민행복제15차",
-   "kind": "ABCP",
-   "series": "제9-3회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-06-15",
-   "days": 223,
-   "amount": 1500.0,
-   "arranger": "부국증권",
-   "asset_manager": "부국증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "(주)국민은행의 정기예금 원리금 지급의무"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "CDO(정기예금 유동화)",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Y38kaVlL41TTGLBt5m8SRW.Yn7PkUpRdJCoZN9DknMw%3D&encSvcSeqNo=HKfjOENZDwPsvO7GK8bTpQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=228408&compNm=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C15%EC%B0%A8%28%EC%A3%BC%29"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-40.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%ED%96%89%EB%B3%B5%EC%A0%9C15%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.044,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "국민챔피온제십칠차",
-   "kind": "ABCP",
-   "series": "제7-2회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-10-01",
-   "days": 331,
-   "amount": 6.2,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜국민은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜국민은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=bf2137eb-0e81-4202-bc3f-dcdad7b58875"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-20.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%EC%B1%94%ED%94%BC%EC%98%A8%EC%A0%9C%EC%8B%AD%EC%B9%A0%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "국민챔피온제십칠차",
-   "kind": "ABCP",
-   "series": "제7-1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "NICE",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    },
-    {
-     "agency": "한신평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "NICE",
-    "한신평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2027-04-02",
-   "days": 149,
-   "amount": 2400.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
-   "supports": [
-    {
-     "company": "국민은행",
-     "summary": "정기예금",
-     "detail": "정기예금 원리금 상환 의무자인 ㈜국민은행의 신용도 수준으로 통제"
-    }
-   ],
-   "pf": "일반",
-   "deal_type": "정기예금 유동화(CDO)",
-   "asset": "㈜국민은행의 정기예금으로 운용되는 특정금전신탁 수익권",
-   "detail_source": "NICE",
-   "reports": [
-    {
-     "agency": "NICE",
-     "url": "https://www.nicerating.com/common/fileDown.do?docId=bf2137eb-0e81-4202-bc3f-dcdad7b58875"
-    },
-    {
-     "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261104-20.pdf&fileTitle=%EA%B5%AD%EB%AF%BC%EC%B1%94%ED%94%BC%EC%98%A8%EC%A0%9C%EC%8B%AD%EC%B9%A0%EC%B0%A8&writedate=20261104"
-    }
-   ],
-   "kofia": {
-    "rate": 4.5,
-    "trade_date": "2026-11-04",
-    "source": "직접매입(할인)"
-   }
-  },
-  {
-   "spc": "골든포레스트제팔차",
-   "kind": "ABSTB",
-   "series": "제1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2026-11-05",
-   "days": 1,
-   "amount": 100.0,
-   "arranger": "한양증권",
-   "asset_manager": null,
-   "supports": [],
-   "pf": "일반",
-   "deal_type": "MMT수익권 유동화",
-   "asset": "MMT수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=uRYHCiczF2oyBqyn7WSiZX0xir7EUBOW2oz37VAoRtw%3D&encSvcSeqNo=Uj61iZH5381rF%40B28Nr26g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240574&compNm=%EA%B3%A8%EB%93%A0%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%EC%A0%9C%ED%8C%94%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.0,
-    "trade_date": "2026-11-04",
-    "source": "매출"
-   }
-  },
-  {
-   "spc": "골든포레스트제칠차",
-   "kind": "ABSTB",
-   "series": "제1회",
-   "grade": "A1",
-   "ratings": [
-    {
-     "agency": "한기평",
-     "grade": "A1",
-     "eval_date": "2026-11-04"
-    }
-   ],
-   "agencies": [
-    "한기평"
-   ],
-   "issue_date": "2026-11-04",
-   "maturity": "2026-11-05",
-   "days": 1,
-   "amount": 100.0,
-   "arranger": "한양증권",
-   "asset_manager": null,
-   "supports": [],
-   "pf": "일반",
-   "deal_type": "MMT수익권 유동화",
-   "asset": "MMT수익권",
-   "detail_source": "한기평",
-   "reports": [
-    {
-     "agency": "한기평",
-     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=RLLn5mblBVJcpH3RXnQa9gpHwKp79wBoOegmGHs%408Hk%3D&encSvcSeqNo=iSymLFDHyQF56k73CuugPg%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240573&compNm=%EA%B3%A8%EB%93%A0%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%EC%A0%9C%EC%B9%A0%EC%B0%A8%28%EC%A3%BC%29"
-    }
-   ],
-   "kofia": {
-    "rate": 4.0,
-    "trade_date": "2026-11-04",
     "source": "매출"
    }
   }
