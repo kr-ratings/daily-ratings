@@ -86,3 +86,5 @@ footer .fnote summary::after{content:"";width:6px;height:6px;border-right:1.6px 
 footer .fnote[open] summary::after{transform:translateY(1px) rotate(-135deg)}
 footer .fnote summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 footer .fnote>p{margin:10px 0 0;max-width:92ch}
+.hright .cad{font-size:.78rem;color:var(--muted);text-align:right;margin-top:2px}
+@media (max-width:760px){.hright .cad{text-align:left}}
