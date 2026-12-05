@@ -110,6 +110,7 @@ html.npf-lock,html.npf-lock body{overflow:hidden}
 .npf-sheet-in{position:relative;width:100%;max-width:520px;max-height:88vh;overflow:auto;background:var(--surface);color:var(--fg);border-radius:24px 24px 0 0;padding:22px 20px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(17,24,39,.18);animation:npf-up .22s ease-out}
 @keyframes npf-up{from{transform:translateY(28px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.npf-sheet-in{animation:none}}
+.npf-sheet-in:focus{outline:none}
 .npf-sheet-hd{display:flex;gap:14px;align-items:flex-start}
 .npf-sheet-hd img{flex:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--n-bd)}
 .npf-sheet-hd div{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding-top:2px}
