@@ -41,7 +41,7 @@ section>.sec-head h2::before{content:"";display:inline-block;width:10px;height:1
 .kpi .name b,.rate .name b{font-weight:700;font-size:1.02rem;color:var(--n-name)}
 .kpi .num,.rate .num{font-size:2.3rem;font-weight:800;letter-spacing:-.035em;color:var(--n-strong)}
 td.num,th.num,td.date{letter-spacing:-.01em}
-.table-box{overflow:hidden}
+.table-box{overflow:auto}
 th{background:var(--surface);color:var(--n-th);font-size:.78rem;font-weight:600;border-bottom-color:var(--n-ctl)!important}
 th,td{border-bottom-color:var(--n-row)}
 td{padding-top:11px;padding-bottom:11px}
