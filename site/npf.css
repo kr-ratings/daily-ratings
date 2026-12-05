@@ -1,0 +1,79 @@
+/* namepf 공통 디자인 — 다섯 사이트(namepf.com · abs · cons · apt · dc)가 같은 파일을 씀.
+   각 사이트의 <style> 다음에 불러와 색 · 글꼴 · 카드 · 선택 버튼 · 머리글을 덮어씀. */
+:root{
+  --pad:clamp(16px,3.2vw,48px);
+  --f-sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--f-mono:var(--f-sans);
+  --bg:#FFFFFF;--surface:#FFFFFF;--line:#ECEEF2;--fg:#191F28;--muted:#6B7684;
+  --up:#E42939;--down:#2F6FED;--flat:#8B95A1;
+  --ac:#2F6FED;--ac-soft:#EEF3FE;--accent:var(--ac);--accent-soft:var(--ac-soft);--spark:var(--ac);--spark-fill:rgba(47,111,237,.09);
+  --seg1:#2F6FED;--seg2:#6E9BF3;--seg3:#A9C4F8;--seg4:#D6E3FC;
+  --sup-a:#2F6FED;--sup-p:#D6E3FC;--sup-ph:#2F6FED;--sup-zone:rgba(47,111,237,.045);
+  --mb0:#1E56C8;--mb1:#4F86F0;--mb2:#A9C4F8;--mb3:#DCE7FD;
+  --st-p:#A9C4F8;--st-s:#2F6FED;--st-d:#14306E;--cap:#2F6FED;--c1:#2F6FED;
+  --n-band:#EEF3FE;--n-bar:#FFFFFF;--n-bd:#EEF0F3;--n-ctl:#E5E7EB;--n-ctl-bg:#FFFFFF;--n-sub:#4B5563;--n-strong:#111827;--n-name:#374151;--n-th:#6B7280;--n-row:#F1F2F5;--n-info:#F7F8FA;--n-pill:#4B5563;--n-tab:#8B95A1;--n-l1:#14306E;
+  --n-shadow:0 1px 2px rgba(17,24,39,.04),0 8px 24px rgba(17,24,39,.05);
+}
+#mk{--f-sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;--f-mono:var(--f-sans)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ac:#6B9BFF;--ac-soft:#1A2540;--accent:var(--ac);--accent-soft:var(--ac-soft);--spark:var(--ac);--spark-fill:rgba(107,155,255,.14);
+  --n-band:#131C2E;--n-bar:#12161D;--n-bd:#232936;--n-ctl:#2E3545;--n-ctl-bg:#161B24;--n-sub:#A9B1BF;--n-strong:#F1F3F7;--n-name:#C9D0DA;--n-th:#9AA3B2;--n-row:#1F2530;--n-info:#161B24;--n-pill:#B4BCC8;--n-tab:#7D8696;--n-l1:#DCE6FD;--n-shadow:none}}
+:root[data-theme="dark"]{
+  --ac:#6B9BFF;--ac-soft:#1A2540;--accent:var(--ac);--accent-soft:var(--ac-soft);--spark:var(--ac);--spark-fill:rgba(107,155,255,.14);
+  --n-band:#131C2E;--n-bar:#12161D;--n-bd:#232936;--n-ctl:#2E3545;--n-ctl-bg:#161B24;--n-sub:#A9B1BF;--n-strong:#F1F3F7;--n-name:#C9D0DA;--n-th:#9AA3B2;--n-row:#1F2530;--n-info:#161B24;--n-pill:#B4BCC8;--n-tab:#7D8696;--n-l1:#DCE6FD;--n-shadow:none}
+
+body{background:var(--bg);color:var(--fg);font-family:var(--f-sans);letter-spacing:-.015em;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.sisters{display:none!important}
+.wrap{padding-inline:var(--pad);gap:36px;padding-block:0 64px}
+.wrap>header{margin-inline:calc(50% - 50vw);padding:40px calc(50vw - 50% + var(--pad)) 36px;background:var(--n-band);align-items:flex-end}
+header h1{font-size:2.3rem;font-weight:800;letter-spacing:-.045em;word-break:keep-all}
+header .sub{word-break:keep-all}
+header .sub{font-size:1rem;color:var(--n-sub);line-height:1.6;margin-top:8px}
+.updated{background:var(--n-ctl-bg);border-radius:999px;padding:8px 14px;font-size:.8rem;font-weight:600;color:var(--n-name)}
+.eyebrow{font-family:var(--f-sans);letter-spacing:0;font-size:.85rem;font-weight:700;color:var(--ac)}
+h2{font-size:1.45rem;font-weight:800;letter-spacing:-.035em;color:var(--fg)}
+section>.sec-head h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:10px;vertical-align:3px}
+.sec-head{margin-bottom:16px}
+.sec-head .note{font-size:.82rem;color:var(--muted)}
+.kpis,.rates,.card,.table-box,.feed,.chart-card,.pipe-card,.u-card,.cfold,.cost,.profile,.seek,.list,.tile{border:1px solid var(--n-bd)!important;border-radius:24px!important;box-shadow:var(--n-shadow)}
+.info{border-color:transparent!important;border-radius:18px!important;background:var(--n-info)!important}
+.kpi,.rate{padding:24px 26px}
+.kpi + .kpi,.rate + .rate{border-left-color:var(--n-row)}
+.kpi .name b,.rate .name b{font-weight:700;font-size:1.02rem;color:var(--n-name)}
+.kpi .num,.rate .num{font-size:2.3rem;font-weight:800;letter-spacing:-.035em;color:var(--n-strong)}
+td.num,th.num,td.date{letter-spacing:-.01em}
+.table-box{overflow:hidden}
+th{background:var(--surface);color:var(--n-th);font-size:.78rem;font-weight:600;border-bottom-color:var(--n-ctl)!important}
+th,td{border-bottom-color:var(--n-row)}
+td{padding-top:11px;padding-bottom:11px}
+tbody tr:hover td{background:var(--ac-soft)}
+.seg{border:1.5px solid var(--n-ctl);background:var(--n-ctl-bg);border-radius:999px;padding:3px;gap:2px}
+.seg button{border-radius:999px;color:var(--n-pill);font-weight:600}
+.seg button + button{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--ac);color:#fff}
+select,input[type=search]{border:1.5px solid var(--n-ctl);border-radius:999px;padding-inline:12px}
+.dl{background:var(--n-ctl-bg);border:1.5px solid var(--n-ctl);border-radius:999px;color:var(--fg)}
+footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--n-bd);padding-top:20px}
+
+/* 공통 머리글 · 모바일 하단 탭 */
+.npf-bar{position:sticky;top:0;z-index:50;background:var(--n-bar);border-bottom:1px solid var(--n-bd)}
+.npf-in{max-width:1680px;margin:0 auto;padding:0 var(--pad);min-height:68px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.npf-logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--fg);font-weight:800;font-size:20px;letter-spacing:-.03em}
+.npf-logo:hover{color:var(--fg)}
+.npf-nav{display:flex;gap:4px;flex-wrap:wrap}
+.npf-nav a{display:flex;align-items:center;padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600;color:var(--n-name);text-decoration:none}
+.npf-nav a:hover{background:var(--ac-soft)}
+.npf-nav a[aria-current]{background:var(--ac);color:#fff}
+.npf-bar a:focus-visible,.npf-tab a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.npf-tab{display:none}
+@media (max-width:640px){
+  .npf-in{min-height:56px}
+  .npf-nav{display:none}
+  .npf-tab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:60;height:calc(64px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--n-bar);border-top:1px solid var(--n-bd)}
+  .npf-tab a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;font-weight:600;color:var(--n-tab);text-decoration:none}
+  .npf-tab svg{width:22px;height:22px}
+  .npf-tab a[aria-current]{color:var(--ac)}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .wrap>header{padding:28px calc(50vw - 50% + var(--pad)) 24px}
+  header h1{font-size:1.7rem}
+}
+@media print{.npf-bar,.npf-tab{display:none}}
