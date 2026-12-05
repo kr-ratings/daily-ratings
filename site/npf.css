@@ -96,3 +96,36 @@ footer .fnote>p{margin:10px 0 0;max-width:92ch}
 .npf-more:focus-visible{outline:2px solid var(--ac);outline-offset:2px;border-radius:4px}
 .npf-more[hidden]{display:none}
 .explain.npf-clamp:not(.npf-open){padding-top:0;padding-bottom:0;border-top:10px solid transparent;border-bottom:10px solid transparent}
+
+/* 앱 설치(홈 화면에 추가) — npf-app.js */
+.npf-app{margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 15px 0 13px;border:0;border-radius:999px;background:var(--ac-soft);color:var(--ac);font:inherit;font-size:14px;font-weight:700;letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+.npf-app svg{width:17px;height:17px;flex:none}
+.npf-app:active{filter:brightness(.96)}
+.npf-app:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.npf-app[hidden]{display:none}
+html.npf-lock,html.npf-lock body{overflow:hidden}
+.npf-sheet{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center;font-family:var(--f-sans)}
+.npf-sheet[hidden]{display:none}
+.npf-sheet-bg{position:absolute;inset:0;background:rgba(17,24,39,.42)}
+.npf-sheet-in{position:relative;width:100%;max-width:520px;max-height:88vh;overflow:auto;background:var(--surface);color:var(--fg);border-radius:24px 24px 0 0;padding:22px 20px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(17,24,39,.18);animation:npf-up .22s ease-out}
+@keyframes npf-up{from{transform:translateY(28px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.npf-sheet-in{animation:none}}
+.npf-sheet-hd{display:flex;gap:14px;align-items:flex-start}
+.npf-sheet-hd img{flex:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--n-bd)}
+.npf-sheet-hd div{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding-top:2px}
+.npf-sheet-hd b{font-size:1.08rem;font-weight:800;letter-spacing:-.03em;color:var(--n-strong)}
+.npf-sheet-hd span{font-size:.86rem;line-height:1.5;color:var(--n-sub);word-break:keep-all}
+.npf-sheet-x{all:unset;flex:none;display:grid;place-items:center;width:34px;height:34px;margin:-4px -6px 0 0;border-radius:999px;color:var(--n-th);cursor:pointer}
+.npf-sheet-x svg{width:18px;height:18px}
+.npf-sheet-x:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.npf-steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.npf-steps li{counter-increment:s;position:relative;padding:13px 14px 13px 50px;background:var(--n-info);border-radius:16px;font-size:.9rem;line-height:1.6;color:var(--n-name);word-break:keep-all}
+.npf-steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:24px;height:24px;border-radius:999px;background:var(--ac);color:#fff;font-size:.78rem;font-weight:800;display:grid;place-items:center;line-height:1}
+.npf-k{display:inline-grid;place-items:center;width:26px;height:24px;margin:0 2px;vertical-align:-6px;border-radius:7px;background:var(--surface);border:1px solid var(--n-bd);color:var(--ac)}
+.npf-k svg{width:16px;height:16px}
+.npf-sheet-go,.npf-sheet-ok{display:flex;align-items:center;justify-content:center;width:100%;height:48px;margin-top:14px;border-radius:14px;font:inherit;font-size:.98rem;font-weight:700;text-decoration:none;cursor:pointer;box-sizing:border-box}
+.npf-sheet-go{background:var(--ac);color:#fff;border:0}
+.npf-sheet-ok{background:var(--n-info);color:var(--n-name);border:0}
+.npf-sheet-go+.npf-sheet-ok{margin-top:8px}
+.npf-sheet-go:focus-visible,.npf-sheet-ok:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media print{.npf-app,.npf-sheet{display:none!important}}
