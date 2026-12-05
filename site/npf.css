@@ -77,3 +77,12 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--n-bd);paddi
   header h1{font-size:1.7rem}
 }
 @media print{.npf-bar,.npf-tab{display:none}}
+
+/* 하단 안내문 접기(자료 출처 · 이용 안내) */
+footer .fnote{margin:0 0 14px}
+footer .fnote summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-size:.8rem;font-weight:600;color:var(--n-name);background:var(--n-info);border-radius:999px;padding:7px 14px}
+footer .fnote summary::-webkit-details-marker{display:none}
+footer .fnote summary::after{content:"";width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+footer .fnote[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+footer .fnote summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+footer .fnote>p{margin:10px 0 0;max-width:92ch}
