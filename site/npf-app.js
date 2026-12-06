@@ -1,3 +1,33 @@
+/* 알약 모양(완전히 둥근) 버튼 묶음 · 수집 시각 표시가 좁은 화면에서 두 줄 이상이 되면
+   npf-wrap 표시를 붙여 덜 둥근 모서리로 바꿈(둥근 끝에 첫 버튼이 잘리지 않게). npf.css와 짝. */
+(function () {
+  var D = document, SEL = '.seg, .updated';
+  function multi(el) {
+    if (el.classList.contains('seg')) {
+      var t = null, k = el.children;
+      for (var i = 0; i < k.length; i++) {
+        if (!k[i].offsetParent) continue;
+        var y = k[i].offsetTop;
+        if (t === null) t = y; else if (Math.abs(y - t) > 4) return true;
+      }
+      return false;
+    }
+    var cs = getComputedStyle(el), lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.4;
+    return el.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) > lh * 1.5;
+  }
+  function check(el) { if (el.offsetParent) el.classList.toggle('npf-wrap', multi(el)); }
+  function all() { D.querySelectorAll(SEL).forEach(check); }
+  var ro = window.ResizeObserver ? new ResizeObserver(function (es) { es.forEach(function (e) { check(e.target); }); }) : null;
+  function watch() { D.querySelectorAll(SEL).forEach(function (el) { if (ro && !el.__npfW) { el.__npfW = 1; ro.observe(el); } }); all(); }
+  var raf = 0;
+  function soon() { if (!raf) raf = requestAnimationFrame(function () { raf = 0; watch(); }); }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', watch); else watch();
+  window.addEventListener('load', all);
+  window.addEventListener('resize', soon);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(all);
+  if (window.MutationObserver) new MutationObserver(soon).observe(D.documentElement, { childList: true, subtree: true });
+})();
+
 /* namepf 앱 설치(홈 화면에 추가) — 다섯 사이트 공통.
    앱은 namepf 하나: 어느 사이트에서 '앱 설치'를 눌러도 namepf 홈(namepf.com)으로 와서
    홈 화면에 namepf 하나만 추가되게 함. 앱 정보(manifest)는 namepf 홈에만 있음.

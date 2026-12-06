@@ -51,7 +51,8 @@ th,td{border-bottom-color:var(--n-row)}
 td{padding-top:11px;padding-bottom:11px}
 tbody tr:hover td{background:var(--ac-soft)}
 .seg{border:1.5px solid var(--n-ctl);background:var(--n-ctl-bg);border-radius:999px;padding:3px;gap:2px}
-.seg button{border-radius:999px;color:var(--n-pill);font-weight:600}
+.seg{flex-wrap:wrap}
+.seg button{border-radius:999px;color:var(--n-pill);font-weight:600;white-space:nowrap}
 .seg button + button{border-left:0}
 .seg button[aria-pressed="true"]{background:var(--ac);color:#fff}
 select,input[type=search]{border:1.5px solid var(--n-ctl);border-radius:999px;padding-inline:12px}
@@ -134,3 +135,7 @@ html.npf-lock,html.npf-lock body{overflow:hidden}
 .npf-sheet-go+.npf-sheet-ok{margin-top:8px}
 .npf-sheet-go:focus-visible,.npf-sheet-ok:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 @media print{.npf-app,.npf-sheet{display:none!important}}
+
+/* 알약 모양이 두 줄 이상으로 늘어난 경우(npf-app.js) — 덜 둥근 모서리 */
+.seg.npf-wrap{border-radius:18px!important}
+.updated.npf-wrap{border-radius:16px}
