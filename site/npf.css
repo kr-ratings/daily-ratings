@@ -22,6 +22,9 @@
   --n-band:#131C2E;--n-bar:#12161D;--n-bd:#232936;--n-ctl:#2E3545;--n-ctl-bg:#161B24;--n-sub:#A9B1BF;--n-strong:#F1F3F7;--n-name:#C9D0DA;--n-th:#9AA3B2;--n-row:#1F2530;--n-info:#161B24;--n-pill:#B4BCC8;--n-tab:#7D8696;--n-l1:#DCE6FD;--n-shadow:none}
 
 body{background:var(--bg);color:var(--fg);font-family:var(--f-sans);letter-spacing:-.015em;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+/* 한글 줄바꿈: 단어 중간에서 끊지 않음(칸보다 긴 말만 예외). 표 칸은 사이트별 규칙 유지 */
+body{word-break:keep-all;overflow-wrap:anywhere}
+td,th{overflow-wrap:normal}
 .sisters{display:none!important}
 .wrap{padding-inline:var(--pad);gap:36px;padding-block:0 64px}
 .wrap>header{margin-inline:calc(50% - 50vw);padding:40px calc(50vw - 50%) 36px;background:var(--n-band);align-items:flex-end}
@@ -31,10 +34,11 @@ header .sub{font-size:1rem;color:var(--n-sub);line-height:1.6;margin-top:8px}
 .updated{background:var(--n-ctl-bg);border-radius:999px;padding:8px 14px;font-size:.8rem;font-weight:600;color:var(--n-name)}
 .eyebrow{font-family:var(--f-sans);letter-spacing:0;font-size:.85rem;font-weight:700;color:var(--ac)}
 h2{font-size:1.45rem;font-weight:800;letter-spacing:-.035em;color:var(--fg)}
-section>.sec-head h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:10px;vertical-align:3px}
+.sec-head h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--ac);margin-right:10px;vertical-align:3px}
 .sec-head{margin-bottom:16px}
 .sec-head .note{font-size:.82rem;color:var(--muted)}
-.kpis,.rates,.card,.table-box,.feed,.chart-card,.pipe-card,.u-card,.cfold,.cost,.profile,.seek,.list,.tile{border:1px solid var(--n-bd)!important;border-radius:24px!important;box-shadow:var(--n-shadow)}
+/* 바깥 상자에만 테두리 · 둥근 모서리(상자 안에 든 목록 · 상자에는 겹쳐 그리지 않음) */
+:is(.kpis,.rates,.card,.table-box,.feed,.chart-card,.pipe-card,.u-card,.cfold,.cost,.profile,.seek,.list,.tile):not(:is(.kpis,.rates,.card,.table-box,.feed,.chart-card,.pipe-card,.u-card,.cfold,.cost,.profile,.seek,.list,.tile) *){border:1px solid var(--n-bd)!important;border-radius:24px!important;box-shadow:var(--n-shadow)}
 .info{border-color:transparent!important;border-radius:18px!important;background:var(--n-info)!important}
 .kpi,.rate{padding:24px 26px}
 .kpi + .kpi,.rate + .rate{border-left-color:var(--n-row)}
