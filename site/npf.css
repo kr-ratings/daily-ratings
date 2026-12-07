@@ -165,3 +165,16 @@ details.mfold[open]>summary{margin-bottom:10px}
 @media (prefers-reduced-motion:reduce){.sx-wrap::after{transition:none}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sx-wrap{--sx-sh:rgba(0,0,0,.42)}}
 :root[data-theme="dark"] .sx-wrap{--sx-sh:rgba(0,0,0,.42)}
+/* 하단 담당자 줄(2026-12-07): 기획 · 제작 · 메일 · 전화 한 줄 + 딜 실적 작은 버튼(같은 글자 크기). 휴대폰은 이름 / 메일 · 전화 / 버튼 */
+footer .ftr{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:2px 0 0}
+footer .ftr-by{margin:0;color:var(--muted);font-size:.8rem;line-height:1.7}
+footer .ftr-by .lb{margin-right:.75em}
+footer .ftr-by b{color:var(--n-name);font-weight:600}
+footer .ftr-by a{color:var(--n-name);text-decoration:none;white-space:nowrap}
+footer .ftr-by a:hover{color:var(--ac);text-decoration:underline}
+footer .ftr-by i{font-style:normal;margin:0 .45em;opacity:.45}
+footer .ftr-go{position:relative;display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;background:var(--ac-soft);color:var(--ac);font-weight:600;font-size:.8rem;line-height:1.6;text-decoration:none;white-space:nowrap}
+footer .ftr-go::after{content:"";position:absolute;inset:-8px -6px}
+footer .ftr-go:hover{text-decoration:none;filter:brightness(.97)}
+footer .ftr-go:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media (max-width:760px){footer .ftr{flex-direction:column;align-items:flex-start;gap:8px}footer .ftr-by .br{display:block;height:2px}footer .ftr-by .br+i{display:none}}
