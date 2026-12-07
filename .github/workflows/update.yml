@@ -52,6 +52,8 @@ jobs:
         run: |
           git config user.name "daily-ratings-bot"
           git config user.email "daily-ratings-bot@users.noreply.github.com"
+          # 새로 모은 자료가 갑자기 비었거나 크게 줄었으면 그 파일은 직전 것 유지(공통 점검)
+          python3 tools/data_guard.py site/data || true
           git add site/data cache
           if git diff --cached --quiet; then
             echo "변경 없음"
