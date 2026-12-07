@@ -201,7 +201,9 @@ def main() -> int:
         return (0 if uncovered else 1, "".join(chr(0x10FFFF - ord(c)) for c in e["eval_date"]))
     need.sort(key=prio)
     try:
-        parsed = op.load_all([e["doc"] for e in need], log=log)
+        nice_ok = status["sources"].get("NICE", {}).get("ok")
+        # NICE 목록부터 못 받은 날(접속 차단)은 NICE 의견서도 받지 않는다 — 받아 둔 것은 캐시에서 그대로 씀
+        parsed = op.load_all([e["doc"] for e in need if nice_ok or e["agency"] != "NICE"], log=log)
         st = getattr(op.load_all, "stats", {})
         missing = sum(1 for e in need if op.doc_key(e["doc"]) not in parsed)
         status["sources"]["평가의견서"] = {"ok": missing == 0, "docs": len(need), "missing": missing,
@@ -212,8 +214,11 @@ def main() -> int:
     opinion = lambda e: parsed.get(op.doc_key(e["doc"])) if e["doc"] else None  # noqa: E731
 
     try:
-        nice_detail = rt.nice_details({e["ref"] for e in events if e["agency"] == "NICE" and e["ref"]
-                                       and any(in_win(r.get("issue_date")) for r in e["rows"])})
+        refs = {e["ref"] for e in events if e["agency"] == "NICE" and e["ref"]
+                and any(in_win(r.get("issue_date")) for r in e["rows"])}
+        if not status["sources"].get("NICE", {}).get("ok"):
+            refs = set()  # NICE 목록부터 못 받은 날은 상세도 받지 않고 캐시만 쓴다(접속이 막힌 날 시간만 씀)
+        nice_detail = rt.nice_details(refs)
     except Exception:  # noqa: BLE001
         nice_detail = {}
 

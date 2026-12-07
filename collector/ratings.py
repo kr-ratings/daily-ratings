@@ -11,7 +11,7 @@ import re
 
 from bs4 import BeautifulSoup
 
-from .util import CACHE_DIR, clean_grade, parse_date, read_json, request, session, to_num, write_json
+from .util import CACHE_DIR, HardTimeout, clean_grade, hard_limit, parse_date, read_json, request, session, to_num, write_json
 
 KINDS = {"ABSTB", "ABCP"}
 
@@ -61,15 +61,15 @@ def nice_details(refs: set[str]) -> dict:
     cache_path = CACHE_DIR / "nice_spc.json"
     cache = read_json(cache_path, {})
     sess = session()
+    # 2026-12-07: GitHub 실행에서 NICE 가 회사마다 한참씩 붙잡아(재시도·대기 포함) 수집 전체가 멈춤 →
+    # 한 번 시도 · 회사당 벽시계 45초, 한 번이라도 접속이 안 되면 남은 회사는 다음 실행 때 받는다.
     for ref in sorted(r for r in refs if r and r not in cache):
         try:
-            html = request(sess, "GET", "https://www.nicerating.com/disclosure/securitizationCompanyGrade.do",
-                           params={"cmpCd": ref}, timeout=60).text
-        except Exception as e:  # noqa: BLE001
-            # 접속 자체가 막혔으면(400·403) 남은 회사도 같으므로 바로 멈춘다 — 다음 실행 때 다시
-            if getattr(getattr(e, "response", None), "status_code", None) in (400, 403):
-                break
-            continue
+            with hard_limit(45, "NICE 회사 상세"):
+                html = request(sess, "GET", "https://www.nicerating.com/disclosure/securitizationCompanyGrade.do",
+                               params={"cmpCd": ref}, timeout=(10, 30), tries=1).text
+        except (Exception, HardTimeout):  # noqa: BLE001
+            break
         soup = BeautifulSoup(html, "lxml")
         info = {}
         for t in soup.find_all("table")[:3]:
