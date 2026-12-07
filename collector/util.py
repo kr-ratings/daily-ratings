@@ -63,6 +63,8 @@ def hard_limit(sec: float, what: str = "요청"):
 
     def _h(signum, frame):  # noqa: ARG001
         raise HardTimeout(f"{what} {sec:.0f}초 넘음")
+    # 실행 환경이 SIGALRM 을 막아 둔 채 프로세스를 띄우면(부모 마스크 상속) 한도가 울리지 않으므로 풀어 둔다
+    signal.pthread_sigmask(signal.SIG_UNBLOCK, {signal.SIGALRM})
     old = signal.signal(signal.SIGALRM, _h)
     signal.setitimer(signal.ITIMER_REAL, sec)
     try:

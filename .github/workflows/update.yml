@@ -41,6 +41,8 @@ jobs:
 
       - name: 데이터 수집
         if: github.event_name != 'push'
+        # 평소 5~8분. 멈추면 2시간 동안 다음 예약 실행까지 막으므로 40분에서 끊는다(이때는 자료를 올리지 않음)
+        timeout-minutes: 40
         env:
           ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
           EVAL_LOOKBACK_DAYS: "120"

@@ -9,8 +9,10 @@
 from __future__ import annotations
 
 import datetime as dt
+import faulthandler
 import os
 import re
+import signal
 import sys
 
 from . import opinions as op
@@ -329,4 +331,12 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    # 어디서 멈추는지 남기기: 15분 넘게 돌면 그 시점의 호출 위치를 로그에 찍는다(멈춤 진단용, 결과에는 영향 없음)
+    faulthandler.dump_traceback_later(900, repeat=True, file=sys.stderr)
+    if hasattr(signal, "pthread_sigmask"):
+        blocked = signal.pthread_sigmask(signal.SIG_BLOCK, [])
+        if blocked:
+            log("막혀 있던 신호:", sorted(int(x) for x in blocked))
+    rc = main()
+    faulthandler.cancel_dump_traceback_later()
+    raise SystemExit(rc)
