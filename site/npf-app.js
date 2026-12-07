@@ -223,3 +223,11 @@
   function start(){ all(); var mo=new MutationObserver(later); document.querySelectorAll('table.mc').forEach(function(t){ mo.observe(t,{childList:true,subtree:true}); }); }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
 })();
+
+/* 휴대폰에서만 접히는 설명(details.mfold): 휴대폰이면 접고, PC면 펼침 */
+(function(){
+  var mq=window.matchMedia("(max-width:760px)");
+  function all(){ document.querySelectorAll("details.mfold").forEach(function(d){ d.open=!mq.matches; }); }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",all); else all();
+  if(mq.addEventListener) mq.addEventListener("change",all); else if(mq.addListener) mq.addListener(all);
+})();
