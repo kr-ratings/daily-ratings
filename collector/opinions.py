@@ -9,6 +9,7 @@
 """
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 import tempfile
@@ -25,6 +26,22 @@ GRADE = r"([AB][123]?\s?[+-]?\s*\(\s*sf\s*\))"
 _local = threading.local()
 # 한기평은 동시 요청이 많으면 429를 돌려준다 → 평가사별 동시 다운로드 수 제한
 _LIMIT = {"NICE": threading.Semaphore(3), "한기평": threading.Semaphore(1), "한신평": threading.Semaphore(3)}
+# 2026-12-07: 한기평 서버가 응답을 아주 느리게 흘려보내 실행이 2시간 제한에 걸려 통째로 취소된 일이 있어,
+# 문서 한 건 · 의견서 단계 전체에 시간 한도를 둔다. 못 받은 문서는 캐시에 없으니 다음 실행 때 이어서 받는다.
+DL_MAX_SEC = float(os.environ.get("OPINION_DL_MAX_SEC", "120"))      # 문서 한 건 내려받기 최대 시간
+BUDGET_SEC = float(os.environ.get("OPINION_BUDGET_SEC", "600"))      # 의견서 단계 전체 최대 시간
+_TIMEOUT = (15, 45)                                                   # (연결, 읽기 한 번) 초
+
+
+def _body(r) -> bytes:
+    """응답 본문을 DL_MAX_SEC 초 안에 받는다(아주 느리게 흘러오면 끊음)."""
+    t0, buf = time.monotonic(), bytearray()
+    for chunk in r.iter_content(65536):
+        buf += chunk
+        if time.monotonic() - t0 > DL_MAX_SEC:
+            r.close()
+            raise TimeoutError(f"내려받기 {DL_MAX_SEC:.0f}초 넘음")
+    return bytes(buf)
 
 
 def _sess():
@@ -55,24 +72,25 @@ def download(doc: dict) -> bytes:
     s = _sess()
     a = doc["agency"]
     if a == "NICE":
-        r = request(s, "GET", "https://www.nicerating.com/common/fileDown.do", params={"docId": doc["id"]}, timeout=90)
+        r = request(s, "GET", "https://www.nicerating.com/common/fileDown.do", params={"docId": doc["id"]}, timeout=_TIMEOUT, stream=True)
     elif a == "한기평":
         if not _local.kr_ready:
             request(s, "GET", "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=360", timeout=60)
             _local.kr_ready = True
-        r = request(s, "GET", "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do", timeout=90, params={
+        r = request(s, "GET", "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do", timeout=_TIMEOUT, stream=True, params={
             "encFileNm": doc["id"], "encSvcSeqNo": doc.get("svc"), "evalNo": doc.get("seq"), "rptNo": "03",
             "fileName": "", "compCd": doc.get("comp_cd"), "compNm": doc.get("comp_nm")})
     elif a == "한신평":
         d = {"menuCd": doc.get("menuCd", "R8"), "gubun": doc.get("gubun", "2"), "fileName": doc["id"],
              "fileTitle": doc.get("title", ""), "writedate": doc.get("writedate", ""), "filePath": "", "fullFileName": ""}
         request(s, "POST", "https://www.kisrating.com/checkFeeFile.json", data=d, timeout=30)
-        r = request(s, "POST", "https://www.kisrating.com/fileDown.do", data=d, timeout=90)
+        r = request(s, "POST", "https://www.kisrating.com/fileDown.do", data=d, timeout=_TIMEOUT, stream=True)
     else:
         raise ValueError(a)
-    if not r.content.startswith(b"%PDF"):
+    data = _body(r)
+    if not data.startswith(b"%PDF"):
         raise RuntimeError(f"{a} 의견서가 PDF가 아님({r.headers.get('Content-Type')})")
-    return r.content
+    return data
 
 
 def pdf_text(data: bytes) -> str:
@@ -225,7 +243,6 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
     한 건씩 KR_INTERVAL초 간격으로, 실행당 최대 KR_MAX_DOCS건만 받고, 차단되면 즉시 멈춘다.
     남은 건은 다음 실행 때 이어서 받는다.
     """
-    import os
     path = CACHE_DIR / "opinions.json"
     cache = read_json(path, {})
     todo = {}
@@ -236,9 +253,17 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
             todo[k] = d
     kr = [(k, d) for k, d in todo.items() if d["agency"] == "한기평"]
     rest = [(k, d) for k, d in todo.items() if d["agency"] != "한기평"]
-    stats = {"fetched": 0, "failed": 0, "kr_left": 0, "kr_blocked": False}
+    stats = {"fetched": 0, "failed": 0, "skipped": 0, "kr_left": 0, "kr_blocked": False, "blocked": []}
+    t0 = time.monotonic()
+    blocked: set[str] = set()   # 이번 실행에서 접속이 막힌 평가사(400·403) — 남은 건은 다음 실행으로
+
+    def over() -> bool:
+        return time.monotonic() - t0 > BUDGET_SEC
 
     def store(k, res):
+        if res.get("skip"):
+            stats["skipped"] += 1
+            return
         if "error" not in res or "PDF가 아님" in res.get("error", ""):
             cache[k] = res
             stats["fetched"] += 1
@@ -247,9 +272,14 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
 
     def work(item):
         k, d = item
+        if over() or d["agency"] in blocked:
+            return k, {"skip": True}
         try:
             return k, fetch_parse(d)
         except Exception as e:  # noqa: BLE001
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            if code in (400, 403):
+                blocked.add(d["agency"])
             return k, {"error": f"{type(e).__name__}: {str(e)[:120]}"}
 
     if rest:
@@ -267,6 +297,9 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
         gap = float(os.environ.get("KR_INTERVAL", "6"))
         log(f"평가의견서(한기평) {len(kr)}건 중 최대 {cap}건 수집")
         for i, (k, d) in enumerate(kr[:cap], 1):
+            if over():
+                log(f"  의견서 단계 시간 한도({BUDGET_SEC:.0f}초) — 남은 한기평 건은 다음 실행 때 이어서 받음")
+                break
             try:
                 data = _download_once(d)
                 store(k, _parse(d, data))
@@ -282,6 +315,9 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
             time.sleep(gap)
         stats["kr_left"] = sum(1 for k, _ in kr if k not in cache)
         write_json(path, cache)
+    stats["blocked"] = sorted(blocked)
+    if stats["skipped"]:
+        log(f"  시간 한도 · 접속 차단으로 이번에 건너뛴 의견서 {stats['skipped']}건(다음 실행 때 다시) — 막힌 평가사: {', '.join(stats['blocked']) or '없음'}")
     load_all.stats = stats
     return cache
 
@@ -290,19 +326,20 @@ def _download_once(doc: dict) -> bytes:
     """한기평 전용: 재시도 없이 1회 요청, 429면 Blocked."""
     s = _sess()
     if not _local.kr_ready:
-        r0 = s.get("https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=360", timeout=60)
+        r0 = s.get("https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=360", timeout=_TIMEOUT)
         if r0.status_code == 429:
             raise Blocked()
         _local.kr_ready = True
-    r = s.get("https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do", timeout=90, params={
+    r = s.get("https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do", timeout=_TIMEOUT, stream=True, params={
         "encFileNm": doc["id"], "encSvcSeqNo": doc.get("svc"), "evalNo": doc.get("seq"), "rptNo": "03",
         "fileName": "", "compCd": doc.get("comp_cd"), "compNm": doc.get("comp_nm")})
     if r.status_code == 429:
         raise Blocked()
     r.raise_for_status()
-    if not r.content.startswith(b"%PDF"):
+    data = _body(r)
+    if not data.startswith(b"%PDF"):
         raise RuntimeError("한기평 의견서가 PDF가 아님")
-    return r.content
+    return data
 
 
 def _parse(doc: dict, data: bytes) -> dict:

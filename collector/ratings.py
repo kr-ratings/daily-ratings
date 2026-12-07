@@ -65,7 +65,10 @@ def nice_details(refs: set[str]) -> dict:
         try:
             html = request(sess, "GET", "https://www.nicerating.com/disclosure/securitizationCompanyGrade.do",
                            params={"cmpCd": ref}, timeout=60).text
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            # 접속 자체가 막혔으면(400·403) 남은 회사도 같으므로 바로 멈춘다 — 다음 실행 때 다시
+            if getattr(getattr(e, "response", None), "status_code", None) in (400, 403):
+                break
             continue
         soup = BeautifulSoup(html, "lxml")
         info = {}
