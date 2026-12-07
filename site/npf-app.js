@@ -206,3 +206,20 @@
   }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', build); else build();
 })();
+
+/* 휴대폰 카드 표(table.mc): 각 칸에 머리줄 이름을 data-label로 달아 카드에서 칸 이름이 보이게 */
+(function(){
+  var sched=false;
+  function lab(t){
+    var hr=t.tHead&&t.tHead.rows[0]; if(!hr) return;
+    var hs=[].map.call(hr.cells,function(th){ return (th.getAttribute('data-l')||th.textContent||'').replace(/[▲▼↑↓]/g,'').replace(/\s+/g,' ').trim(); });
+    [].forEach.call(t.tBodies,function(tb){ [].forEach.call(tb.rows,function(tr){
+      if(tr.cells.length!==hs.length) return;
+      for(var i=0;i<tr.cells.length;i++){ var td=tr.cells[i]; if(hs[i]&&td.getAttribute('data-label')!==hs[i]) td.setAttribute('data-label',hs[i]); }
+    }); });
+  }
+  function all(){ sched=false; document.querySelectorAll('table.mc').forEach(lab); }
+  function later(){ if(!sched){ sched=true; requestAnimationFrame(all); } }
+  function start(){ all(); var mo=new MutationObserver(later); document.querySelectorAll('table.mc').forEach(function(t){ mo.observe(t,{childList:true,subtree:true}); }); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
+})();
