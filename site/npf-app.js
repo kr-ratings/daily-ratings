@@ -214,3 +214,30 @@
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",all); else all();
   if(mq.addEventListener) mq.addEventListener("change",all); else if(mq.addListener) mq.addListener(all);
 })();
+
+/* 넓은 표: 옆으로 더 볼 내용이 남아 있으면 오른쪽 끝을 살짝 흐리게(끝까지 밀면 사라짐) */
+(function(){
+  function px(v){ return parseFloat(v)||0; }
+  function setup(tb){
+    if(tb.parentNode && tb.parentNode.classList && tb.parentNode.classList.contains("sx-wrap")) return;
+    var w=document.createElement("div"); w.className="sx-wrap";
+    tb.parentNode.insertBefore(w,tb); w.appendChild(tb);
+    var raf=0;
+    function upd(){
+      raf=0;
+      var cs=getComputedStyle(tb), bl=px(cs.borderLeftWidth), br=px(cs.borderRightWidth), bt=px(cs.borderTopWidth), bb=px(cs.borderBottomWidth);
+      var sbw=Math.max(0,tb.offsetWidth-tb.clientWidth-bl-br), sbh=Math.max(0,tb.offsetHeight-tb.clientHeight-bt-bb);
+      w.style.setProperty("--sx-r",(br+sbw)+"px"); w.style.setProperty("--sx-b",(bb+sbh)+"px"); w.style.setProperty("--sx-t",bt+"px");
+      w.style.setProperty("--sx-rad",sbw?"0px":Math.max(0,px(cs.borderTopRightRadius)-br)+"px");
+      w.classList.toggle("more", tb.scrollWidth-tb.clientWidth-tb.scrollLeft>2);
+    }
+    function q(){ if(!raf) raf=requestAnimationFrame(upd); }
+    tb.addEventListener("scroll",q,{passive:true});
+    window.addEventListener("resize",q);
+    if(window.ResizeObserver){ var ro=new ResizeObserver(q); ro.observe(tb); if(tb.firstElementChild) ro.observe(tb.firstElementChild); }
+    if(window.MutationObserver) new MutationObserver(q).observe(tb,{childList:true,subtree:true});
+    q();
+  }
+  function all(){ document.querySelectorAll(".table-box").forEach(setup); }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",all); else all();
+})();

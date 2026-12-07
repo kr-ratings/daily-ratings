@@ -158,3 +158,10 @@ details.mfold[open]>summary{margin-bottom:10px}
   .sec-head .status::-webkit-scrollbar{display:none}
   .sec-head .status .src{flex:none;white-space:nowrap}
 }
+/* 넓은 표: 오른쪽에 더 볼 내용이 남았을 때 끝을 흐리게(npf-app.js가 .sx-wrap으로 감싸고 .more를 붙임) */
+.sx-wrap{position:relative}
+.sx-wrap::after{content:"";position:absolute;z-index:3;top:var(--sx-t,1px);right:var(--sx-r,1px);bottom:var(--sx-b,1px);width:36px;pointer-events:none;border-radius:0 var(--sx-rad,0) var(--sx-rad,0) 0;background:linear-gradient(270deg,var(--sx-sh,rgba(15,23,42,.12)),transparent 13px),linear-gradient(90deg,transparent,var(--surface,#fff) 80%);opacity:0;transition:opacity .18s}
+.sx-wrap.more::after{opacity:1}
+@media (prefers-reduced-motion:reduce){.sx-wrap::after{transition:none}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sx-wrap{--sx-sh:rgba(0,0,0,.42)}}
+:root[data-theme="dark"] .sx-wrap{--sx-sh:rgba(0,0,0,.42)}
