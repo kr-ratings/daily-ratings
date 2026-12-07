@@ -144,3 +144,17 @@ html.npf-lock,html.npf-lock body{overflow:hidden}
 /* 알약 모양이 두 줄 이상으로 늘어난 경우(npf-app.js) — 덜 둥근 모서리 */
 .seg.npf-wrap{border-radius:18px!important}
 .updated.npf-wrap{border-radius:16px}
+
+/* 휴대폰에서만 접히는 설명(details.mfold) — PC에서는 펼친 채 요약 줄을 숨겨 지금과 같게 */
+details.mfold>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:600;color:var(--n-sub);padding:7px 13px;border-radius:999px;background:var(--n-info);border:1px solid var(--n-bd)}
+details.mfold>summary::-webkit-details-marker{display:none}
+details.mfold>summary::after{content:"";width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+details.mfold[open]>summary::after{transform:translateY(1px) rotate(-135deg)}
+details.mfold[open]>summary{margin-bottom:10px}
+@media (min-width:761px){details.mfold>summary{display:none}}
+/* 자료 상태 점 줄: 휴대폰에서는 한 줄로(옆으로 밀어 보기) */
+@media (max-width:760px){
+  .sec-head .status{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding-right:24px}
+  .sec-head .status::-webkit-scrollbar{display:none}
+  .sec-head .status .src{flex:none;white-space:nowrap}
+}
