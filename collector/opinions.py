@@ -19,7 +19,7 @@ from urllib.parse import urlencode
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from .util import CACHE_DIR, read_json, request, session, write_json
+from .util import CACHE_DIR, HardTimeout, hard_limit, read_json, request, session, write_json
 
 DATE = r"(\d{4}\.\s?\d{1,2}\.\s?\d{1,2})"
 GRADE = r"([AB][123]?\s?[+-]?\s*\(\s*sf\s*\))"
@@ -34,9 +34,14 @@ _TIMEOUT = (15, 45)                                                   # (연결,
 
 
 def _body(r) -> bytes:
-    """응답 본문을 DL_MAX_SEC 초 안에 받는다(아주 느리게 흘러오면 끊음)."""
-    t0, buf = time.monotonic(), bytearray()
-    for chunk in r.iter_content(65536):
+    """응답 본문을 DL_MAX_SEC 초 안에 받는다(아주 느리게 흘러오면 끊음).
+    iter_content 는 정해진 크기가 찰 때까지 기다려 한도 확인이 늦어지므로, 소켓 읽기 한 번씩(read1) 받으며 확인한다."""
+    t0, buf, raw = time.monotonic(), bytearray(), r.raw
+    rd = (lambda: raw.read1(65536)) if hasattr(raw, "read1") else (lambda: raw.read(1024))
+    while True:
+        chunk = rd()
+        if not chunk:
+            break
         buf += chunk
         if time.monotonic() - t0 > DL_MAX_SEC:
             r.close()
@@ -301,11 +306,18 @@ def load_all(docs: list[dict], workers: int = 4, log=print) -> dict:
                 log(f"  의견서 단계 시간 한도({BUDGET_SEC:.0f}초) — 남은 한기평 건은 다음 실행 때 이어서 받음")
                 break
             try:
-                data = _download_once(d)
+                with hard_limit(DL_MAX_SEC, "한기평 의견서 내려받기"):
+                    data = _download_once(d)
                 store(k, _parse(d, data))
             except Blocked:
                 stats["kr_blocked"] = True
                 log("  한기평 요청 제한으로 중단 — 다음 실행 때 이어서 받음")
+                break
+            except (TimeoutError, HardTimeout) as e:
+                # 응답이 끝나지 않는 경우(2026-12-07 GitHub 실행에서 1시간 넘게 멈춤) — 이번 실행은 한기평 의견서를 멈춘다
+                stats["kr_blocked"] = True
+                blocked.add("한기평")
+                log(f"  한기평 응답 없음({e}) — 남은 건은 다음 실행 때 이어서 받음")
                 break
             except Exception as e:  # noqa: BLE001
                 store(k, {"error": str(e)[:120]})

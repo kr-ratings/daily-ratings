@@ -10,11 +10,16 @@ import datetime as dt
 import re
 from xml.sax.saxutils import escape
 
-from .util import norm_name, request, session
+import os
+
+from .util import HardTimeout, hard_limit, norm_name, request, session
 
 URL = "https://www.kofiabond.or.kr/proframeWeb/XMLSERVICES/"
 _ROW = re.compile(r"<BISComDspDatDTO>(.*?)</BISComDspDatDTO>", re.S)
 _VAL = re.compile(r"<(val\d+)>([^<]*)</\1>")
+# 2026-12-07: 요청 하나가 끝나지 않으면 실행 전체가 멈추므로 요청마다 벽시계 한도를 두고,
+# 응답이 없으면 이번 실행에서는 KOFIA를 더 부르지 않는다(이미 맞춘 거래금리는 캐시에 그대로 남음).
+CALL_MAX_SEC = float(os.environ.get("KOFIA_CALL_MAX_SEC", "150"))
 
 
 def _call(sess, svc: str, fields: dict) -> list[dict]:
@@ -24,8 +29,9 @@ def _call(sess, svc: str, fields: dict) -> list[dict]:
         f"<pfmAppName>BIS-KOFIABOND</pfmAppName><pfmSvcName>{svc}</pfmSvcName><pfmFnName>list</pfmFnName>"
         f"</proframeHeader><systemHeader></systemHeader><BISComDspDatDTO>{body}</BISComDspDatDTO></message>"
     )
-    r = request(sess, "POST", URL, data=xml.encode("utf-8"), timeout=180,
-                headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"})
+    with hard_limit(CALL_MAX_SEC, "KOFIA 조회"):
+        r = request(sess, "POST", URL, data=xml.encode("utf-8"), timeout=(15, 120),
+                    headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"})
     text = r.content.decode("utf-8", errors="replace")
     return [dict(_VAL.findall(m)) for m in _ROW.findall(text)]
 
@@ -50,16 +56,25 @@ class Trades:
         self.abcp: dict[str, list[dict]] = {}   # 거래일 → rows
         self.stb: dict[str, list[dict]] = {}
         self.errors: list[str] = []
+        self.down = False   # 응답이 끝나지 않으면 이번 실행은 더 부르지 않음
+
+    def _safe(self, label: str, svc: str, fields: dict) -> list[dict]:
+        if self.down:
+            return []
+        try:
+            return _call(self.sess, svc, fields)
+        except (TimeoutError, HardTimeout) as e:
+            self.down = True
+            self.errors.append(f"{label}: {e} — 이번 실행은 KOFIA 조회 멈춤")
+        except Exception as e:  # noqa: BLE001
+            self.errors.append(f"{label}: {e}")
+        return []
 
     # ABCP: 하루 단위 조회
     def abcp_on(self, day: dt.date) -> list[dict]:
         k = day.isoformat()
         if k not in self.abcp:
-            try:
-                raw = _call(self.sess, "BISABCPTrdAnnSrchSO", {"val21": day.strftime("%Y%m%d"), "val23": "1"})
-            except Exception as e:  # noqa: BLE001
-                self.errors.append(f"KOFIA ABCP {k}: {e}")
-                raw = []
+            raw = self._safe(f"KOFIA ABCP {k}", "BISABCPTrdAnnSrchSO", {"val21": day.strftime("%Y%m%d"), "val23": "1"})
             self.abcp[k] = [{
                 "trade": _d(r.get("val1")), "name": r.get("val2", ""), "key": norm_name(r.get("val2", "")),
                 "type": r.get("val4", ""), "issue": _d(r.get("val6")), "maturity": _d(r.get("val7")),
@@ -74,12 +89,8 @@ class Trades:
         if not need:
             return
         s, e = min(need), max(need)
-        try:
-            raw = _call(self.sess, "BISITShortPMnyInfoSrchSO",
-                        {"val1": s.strftime("%Y%m%d"), "val2": e.strftime("%Y%m%d"), "val3": "1"})
-        except Exception as ex:  # noqa: BLE001
-            self.errors.append(f"KOFIA 전단채 {s}~{e}: {ex}")
-            raw = []
+        raw = self._safe(f"KOFIA 전단채 {s}~{e}", "BISITShortPMnyInfoSrchSO",
+                         {"val1": s.strftime("%Y%m%d"), "val2": e.strftime("%Y%m%d"), "val3": "1"})
         for d in need:
             self.stb.setdefault(d.isoformat(), [])
         for r in raw:

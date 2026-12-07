@@ -4,6 +4,9 @@ from __future__ import annotations
 import datetime as dt
 import json
 import re
+import contextlib
+import signal
+import threading
 import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -35,12 +38,38 @@ def request(sess: requests.Session, method: str, url: str, *, tries: int = 3, ti
             r = sess.request(method, url, timeout=timeout, **kw)
             r.raise_for_status()
             return r
+        except HardTimeout:
+            raise  # 벽시계 한도에 걸린 것은 다시 시도하지 않는다(한도가 한 번만 걸려 있으므로)
         except Exception as e:  # noqa: BLE001
             last = e
             code = getattr(getattr(e, "response", None), "status_code", None)
             # 429(요청 과다)는 길게 쉬었다가 재시도
             time.sleep(20 * (i + 1) if code == 429 else 2 * (i + 1))
     raise last  # type: ignore[misc]
+
+
+class HardTimeout(Exception):
+    """hard_limit 한도에 걸림. TimeoutError(=socket.timeout)를 물려받으면 urllib3가 읽기 시간 초과로
+    바꿔 감싸 버려 재시도가 다시 일어나므로, 일부러 일반 Exception 으로 둔다."""
+
+
+@contextlib.contextmanager
+def hard_limit(sec: float, what: str = "요청"):
+    """벽시계 기준 한도. 서버가 응답을 아주 느리게 흘려보내 소켓 읽기가 끝나지 않을 때도 끊는다.
+    (리눅스 · 메인 스레드에서만 동작, 그 밖에서는 그냥 통과. 겹쳐 쓰지 않는다.)"""
+    if sec <= 0 or threading.current_thread() is not threading.main_thread() or not hasattr(signal, "setitimer"):
+        yield
+        return
+
+    def _h(signum, frame):  # noqa: ARG001
+        raise HardTimeout(f"{what} {sec:.0f}초 넘음")
+    old = signal.signal(signal.SIGALRM, _h)
+    signal.setitimer(signal.ITIMER_REAL, sec)
+    try:
+        yield
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, old)
 
 
 def today_kst() -> dt.date:
