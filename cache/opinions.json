@@ -235153,5 +235153,786 @@
   "deal_type": "PF Loan 유동화",
   "asset": "대출채권",
   "obligor": "(주)탑글로리"
+ },
+ "한신평:rs20261209-25.pdf": {
+  "schedule": [
+   {
+    "series": "제1회차",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회차",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-03-10",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회차",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-06-10",
+    "maturity": "2027-09-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회차",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-09-10",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회차",
+    "kind": "ABSTB",
+    "amount": 260.0,
+    "issue": "2027-12-10",
+    "maturity": "2028-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회차",
+    "kind": "ABSTB",
+    "amount": 260.0,
+    "issue": "2028-03-10",
+    "maturity": "2028-04-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "케이비증권(주)",
+  "asset_manager": "케이비증권(주)",
+  "supports": [
+   {
+    "company": "케이비증권",
+    "detail": "케이비증권(주)의 사모사채 인수확약"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "PF Loan",
+  "obligor": null
+ },
+ "한신평:rs20261209-10.pdf": {
+  "schedule": [
+   {
+    "series": "제2회차",
+    "kind": "ABSTB",
+    "amount": 1400.0,
+    "issue": "2026-12-09",
+    "maturity": "2027-03-09",
+    "grade": "A1"
+   },
+   {
+    "series": "제1회차",
+    "kind": "ABSTB",
+    "amount": 1400.0,
+    "issue": "2026-09-09",
+    "maturity": "2026-12-09",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "현대차증권(주)",
+  "asset_manager": "현대차증권(주)",
+  "supports": [
+   {
+    "company": "한온시스템",
+    "detail": "한온시스템(주)의 대출원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO",
+  "asset": "대출채권",
+  "obligor": null
+ },
+ "한신평:rs20261209-11.pdf": {
+  "schedule": [
+   {
+    "series": "제3회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2027-03-10",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2027-06-10",
+    "maturity": "2027-09-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2027-09-10",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2027-12-10",
+    "maturity": "2028-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2028-03-10",
+    "maturity": "2028-06-09",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회차",
+    "kind": "ABSTB",
+    "amount": 1000.0,
+    "issue": "2026-09-10",
+    "maturity": "2026-12-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "NH투자증권(주)",
+  "asset_manager": "NH투자증권(주)",
+  "supports": [
+   {
+    "company": "롯데카드",
+    "detail": "롯데카드(주)의 사모사채 원리금 지급의무"
+   },
+   {
+    "company": "NH투자증권",
+    "detail": "NH투자증권(주)의 유동화증권 매입보장"
+   }
+  ],
+  "deal_type": "사모사채 유동화",
+  "asset": "사모사채",
+  "obligor": null
+ },
+ "한신평:rs20261209-21.pdf": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 10.21,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-1회",
+    "kind": "ABCP",
+    "amount": 2450.0,
+    "issue": "2026-03-12",
+    "maturity": "2026-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제3-1회",
+    "kind": "ABCP",
+    "amount": 2.51,
+    "issue": "2026-06-05",
+    "maturity": "2027-02-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-1회",
+    "kind": "ABCP",
+    "amount": 700.0,
+    "issue": "2026-09-02",
+    "maturity": "2026-12-16",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-2회",
+    "kind": "ABCP",
+    "amount": 1700.0,
+    "issue": "2026-09-02",
+    "maturity": "2027-02-04",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-3회",
+    "kind": "ABCP",
+    "amount": 5.15,
+    "issue": "2026-09-02",
+    "maturity": "2027-08-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제5-1회",
+    "kind": "ABCP",
+    "amount": 2450.0,
+    "issue": "2026-10-15",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [
+   {
+    "company": "농협은행",
+    "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO(정기예금 유동화)",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한신평:rs20261209-17.pdf": {
+  "schedule": [
+   {
+    "series": "제5회",
+    "kind": "ABCP",
+    "amount": 10.21,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제3-3회",
+    "kind": "ABCP",
+    "amount": 3.37,
+    "issue": "2026-04-22",
+    "maturity": "2027-02-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-1회",
+    "kind": "ABCP",
+    "amount": 500.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-01-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-2회",
+    "kind": "ABCP",
+    "amount": 350.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-02-12",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-3회",
+    "kind": "ABCP",
+    "amount": 1550.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-4회",
+    "kind": "ABCP",
+    "amount": 1.49,
+    "issue": "2026-10-08",
+    "maturity": "2027-08-05",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [
+   {
+    "company": "농협은행",
+    "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO(정기예금 유동화)",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한신평:rs20261209-13.pdf": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 2.58,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제3-1회",
+    "kind": "ABCP",
+    "amount": 6.23,
+    "issue": "2026-03-06",
+    "maturity": "2027-03-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-1회",
+    "kind": "ABCP",
+    "amount": 700.0,
+    "issue": "2026-09-16",
+    "maturity": "2027-01-07",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-2회",
+    "kind": "ABCP",
+    "amount": 500.0,
+    "issue": "2026-09-16",
+    "maturity": "2027-02-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-3회",
+    "kind": "ABCP",
+    "amount": 1200.0,
+    "issue": "2026-09-16",
+    "maturity": "2027-03-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제4-4회",
+    "kind": "ABCP",
+    "amount": 5.8,
+    "issue": "2026-09-16",
+    "maturity": "2027-09-06",
+    "grade": "A1"
+   },
+   {
+    "series": "제5-1회",
+    "kind": "ABCP",
+    "amount": 500.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-01-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제5-2회",
+    "kind": "ABCP",
+    "amount": 1300.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-03-09",
+    "grade": "A1"
+   },
+   {
+    "series": "제5-3회",
+    "kind": "ABCP",
+    "amount": 600.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제5-4회",
+    "kind": "ABCP",
+    "amount": 4.06,
+    "issue": "2026-10-08",
+    "maturity": "2027-09-06",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [
+   {
+    "company": "농협은행",
+    "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO(정기예금 유동화)",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한신평:rs20261209-15.pdf": {
+  "schedule": [
+   {
+    "series": "제3회",
+    "kind": "ABCP",
+    "amount": 3.72,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제1-2회",
+    "kind": "ABCP",
+    "amount": 2.78,
+    "issue": "2026-04-06",
+    "maturity": "2027-01-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-1회",
+    "kind": "ABCP",
+    "amount": 700.0,
+    "issue": "2026-10-15",
+    "maturity": "2027-01-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-2회",
+    "kind": "ABCP",
+    "amount": 750.0,
+    "issue": "2026-10-15",
+    "maturity": "2027-04-02",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-3회",
+    "kind": "ABCP",
+    "amount": 900.0,
+    "issue": "2026-10-15",
+    "maturity": "2027-06-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-4회",
+    "kind": "ABCP",
+    "amount": 0.98,
+    "issue": "2026-10-15",
+    "maturity": "2027-07-05",
+    "grade": "A1"
+   },
+   {
+    "series": "제2-5회",
+    "kind": "ABCP",
+    "amount": 2.17,
+    "issue": "2026-10-15",
+    "maturity": "2027-10-05",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [
+   {
+    "company": "농협은행",
+    "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO(정기예금 유동화)",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한신평:rs20261209-24.pdf": {
+  "schedule": [
+   {
+    "series": "제3-1회차",
+    "kind": "ABSTB",
+    "amount": 3.0,
+    "issue": "2026-12-09",
+    "maturity": "2027-01-08",
+    "grade": "A2-"
+   },
+   {
+    "series": "제3회차",
+    "kind": "ABSTB",
+    "amount": 196.0,
+    "issue": "2026-10-08",
+    "maturity": "2027-01-08",
+    "grade": "A2-"
+   }
+  ],
+  "arranger": "한화투자증권(주)",
+  "asset_manager": "한화투자증권(주)",
+  "supports": [
+   {
+    "company": "케이씨씨건설",
+    "detail": "(주)케이씨씨건설의 자금보충 및 조건부 기초자산 채무인수 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": null
+ },
+ "한기평:.jWfinQOnsYtwFeHOj21Tcjk2tYLj4IA7Wl78QzHK9k=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-03-10",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-06-10",
+    "maturity": "2027-09-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 520.0,
+    "issue": "2027-09-10",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회",
+    "kind": "ABSTB",
+    "amount": 260.0,
+    "issue": "2027-12-10",
+    "maturity": "2028-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회",
+    "kind": "ABSTB",
+    "amount": 260.0,
+    "issue": "2028-03-10",
+    "maturity": "2028-04-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "케이비증권(주)",
+  "asset_manager": "케이비증권(주)",
+  "supports": [
+   {
+    "company": "케이비증권",
+    "detail": "케이비증권㈜의 사모사채 인수의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "대방산업개발(주)"
+ },
+ "한기평:r5XEN.8TlFdaQiwFc71qFIwydDgmeNHY97ZKFTEoHsY=": {
+  "schedule": [
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 1251.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A2+"
+   }
+  ],
+  "arranger": "교보증권(주)",
+  "asset_manager": "교보증권(주)",
+  "supports": [
+   {
+    "company": "롯데카드",
+    "detail": "참가계약 거래상대방인 롯데카드㈜의 신용도"
+   }
+  ],
+  "deal_type": "카드대금채권 유동화",
+  "asset": "카드대금채권 참가계약에 따른 참가권",
+  "obligor": null
+ },
+ "한기평:woUGJKXFlqdgUFRdE4wauk57LPNXpRqsMQYh2n.NaxA=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 100.0,
+    "issue": "2026-12-09",
+    "maturity": "2026-12-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "키움증권(주)",
+  "asset_manager": "",
+  "supports": [],
+  "deal_type": "MMT수익권 유동화",
+  "asset": "MMT수익권",
+  "obligor": null
+ },
+ "한기평:EqKX5p.cvPaOkNaMu1EuHCgC81zpOAMqsG@9rOl1HcQ=": {
+  "schedule": [
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 450.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한국투자증권(주)",
+  "asset_manager": "한국투자증권(주)",
+  "supports": [
+   {
+    "company": "현대엔지니어링",
+    "detail": "현대엔지니어링㈜의 자금보충(미이행시 유동화증권 채무인수) 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "상도현대메트로센터파크지역주택조합"
+ },
+ "한기평:RHX0kmvpzKlFkI77mIE1cX2FjJ1anoW6w56@tRA@IwE=": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 10.21,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:TNzhRacYomYIH1m1krBZEwe46Vkx5vqBC6OSIMAvroA=": {
+  "schedule": [
+   {
+    "series": "제5회",
+    "kind": "ABCP",
+    "amount": 6.65,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:C26pFei5kueKw4xelBEWDJyVvRDXZWMKJ6THq@s7v3w=": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 2.58,
+    "issue": "2026-12-09",
+    "maturity": "2027-12-08",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:auYXZAPFpAdqg8K.ZSYMk3789x4.ccil7dgWyNrorYs=": {
+  "schedule": [
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 1400.0,
+    "issue": "2026-12-09",
+    "maturity": "2027-03-09",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "현대차증권(주)",
+  "asset_manager": "현대차증권(주)",
+  "supports": [
+   {
+    "company": "한온시스템",
+    "detail": "유동화자산 채무자인 한온시스템㈜의 신용도"
+   }
+  ],
+  "deal_type": "대출채권 유동화",
+  "asset": "대출채권",
+  "obligor": "한온시스템(주)"
+ },
+ "한기평:9Kh1yaWkuV6BfWgYip9ZlPQv0Wg4l1WIRUIdDZt0ykw=": {
+  "schedule": [
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 2500.0,
+    "issue": "2026-12-09",
+    "maturity": "2026-12-24",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "메리츠증권(주)",
+  "asset_manager": "메리츠증권(주)",
+  "supports": [
+   {
+    "company": "현대건설",
+    "detail": "현대건설(주)의 자금보충(미이행시 채무인수) 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권(자산유동화대출)",
+  "obligor": "파라다이스블랙(주)"
+ },
+ "한기평:6uamCLDf98z66pqJLbpuHyBWuMsUQXMaGAAuAgpDeh4=": {
+  "schedule": [
+   {
+    "series": "제98회",
+    "kind": "ABSTB",
+    "amount": 552.0,
+    "issue": "2026-12-09",
+    "maturity": "2027-03-09",
+    "grade": "A2+"
+   },
+   {
+    "series": "제99회",
+    "kind": "ABSTB",
+    "amount": 241.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-09",
+    "grade": "A2+"
+   }
+  ],
+  "arranger": "키움증권(주)",
+  "asset_manager": "키움증권(주)",
+  "supports": [
+   {
+    "company": "신한카드",
+    "detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+   }
+  ],
+  "deal_type": "카드대금채권 유동화",
+  "asset": "카드대금채권 참가계약에 따른 참가권",
+  "obligor": null
+ },
+ "한기평:pTuuGJEEV3qW5j@NdZSUhgPEEICC9.yJpCcsLeqrcus=": {
+  "schedule": [
+   {
+    "series": "제106회",
+    "kind": "ABSTB",
+    "amount": 167.0,
+    "issue": "2026-12-09",
+    "maturity": "2027-03-09",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "키움증권(주)",
+  "asset_manager": "키움증권(주)",
+  "supports": [
+   {
+    "company": "현대카드",
+    "detail": "참가계약 거래상대방인 현대카드㈜의 신용도"
+   }
+  ],
+  "deal_type": "카드대금채권 유동화",
+  "asset": "카드대금채권 참가권",
+  "obligor": null
  }
 }
