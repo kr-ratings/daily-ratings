@@ -90,7 +90,7 @@ h2{font-size:.78rem;font-weight:600;letter-spacing:.08em;color:var(--muted);marg
 .chg{font-family:var(--f-mono);font-size:.85rem;font-variant-numeric:tabular-nums}
 .chg.up{color:var(--up)} .chg.down{color:var(--down)} .chg.flat{color:var(--flat)}
 .chg i{font-style:normal;font-size:.74rem;color:var(--muted);margin-right:4px}
-.spark{width:100%;height:96px;display:block}
+.spark{width:100%;height:96px;display:block;overflow:visible}
 .sparkbox{position:relative;touch-action:pan-y;cursor:crosshair;outline:none;border-radius:4px}
 .sparkbox:focus-visible{box-shadow:0 0 0 2px var(--accent)}
 .spark-guide,.spark-dot,.spark-tip{position:absolute;pointer-events:none}
@@ -427,7 +427,8 @@ function spark(vals){
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
     <polygon points="${p},${H} ${pts} ${lx},${H}" fill="var(--spark-fill)"/>
     <polyline points="${pts}" fill="none" stroke="var(--spark)" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
-    <line x1="${lx}" y1="${ly}" x2="${lx}" y2="${ly}" stroke="var(--spark)" stroke-width="5.5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;
+    <line x1="${lx}" y1="${ly}" x2="${lx}" y2="${ly}" stroke="var(--surface)" stroke-width="9" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <line x1="${lx}" y1="${ly}" x2="${lx}" y2="${ly}" stroke="var(--spark)" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;
 }
 function renderRates(R){
   const el=$("#rates");
