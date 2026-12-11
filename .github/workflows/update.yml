@@ -61,19 +61,9 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
-            # 수집 중에 저장소가 바뀌었을 수 있으므로 최신본 위에 얹어서 올린다
-            if ! git pull --rebase --autostash origin main; then
-              # 같은 자료 파일을 다른 작업(수집 · 금리 빠른 갱신)이 먼저 올려 겹친 경우:
-              # 최신본으로 맞춘 뒤, 이번에 바꾼 파일만 방금 모은 것으로 통째로 덮어 다시 올린다(JSON을 줄 단위로 섞지 않음)
-              git rebase --abort
-              MINE=$(git rev-parse HEAD)
-              git reset -q --hard origin/main
-              git diff --name-only --diff-filter=d "$MINE^" "$MINE" | xargs -r git checkout "$MINE" --
-              git diff --name-only --diff-filter=D "$MINE^" "$MINE" | xargs -r git rm -q --ignore-unmatch --
-              git diff --name-only --diff-filter=d "$MINE^" "$MINE" | xargs -r git add --
-              git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
-            fi
-            git push
+            # 수집 중에 저장소가 바뀌었으면 최신본 위에 이번에 바꾼 것만 다시 얹어 올린다
+            # (status.json 은 항목 단위로 합치고, 나머지 파일은 통째로 — tools/push_data.py)
+            python3 tools/push_data.py
           fi
 
       # GitHub Pages 배포(선택). Cloudflare Pages만 쓰는 경우 Pages를 켜지 않아도 되도록 실패해도 넘어간다.
