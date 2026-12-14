@@ -45,7 +45,7 @@ def nice(start: dt.date, end: dt.date) -> list[dict]:
             parts = a["href"].split("'")
             ref = parts[3] if len(parts) > 3 else None
         doc = None
-        m = re.search(r"fncFileDown\('([^']+)'\)", str(tds[11]))
+        m = re.search(r"(?:fncFileDown|fncOpinionPreview)\('([^']+)'\)", str(tds[11]))
         if m:
             doc = {"agency": "NICE", "id": m.group(1)}
         out.append({

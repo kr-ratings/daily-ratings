@@ -97,32 +97,44 @@ def group_events(rows: list[dict]) -> list[dict]:
 
 
 # ------------------------------------------------------------------ KOFIA 매칭(회차 단위)
+def kofia_days(kind: str, issue: dt.date, today: dt.date) -> list[dt.date]:
+    """회차 하나의 금리를 찾으려고 봐야 하는 거래일: ABCP 는 발행일, 전단채는 발행일~2영업일 뒤(오늘까지)."""
+    if kind == "ABCP":
+        return [issue] if issue <= today else []
+    last = min(add_bdays(issue, 2), today)
+    return [issue + dt.timedelta(days=i) for i in range((last - issue).days + 1) if is_bday(issue + dt.timedelta(days=i))]
+
+
 def match_kofia(kind: str, key: str, issue: dt.date, tr: Trades, today: dt.date) -> dict:
+    # 거래를 받지 못한 날이 하나라도 있으면 '없음'으로 확정하지 않고 다음 실행에서 다시 본다
     if kind == "ABCP":
         if issue > today:
             return {"status": "pending"}
-        rows = [r for r in tr.abcp_on(issue)
-                if r["key"] == key and r["type"] == "직접매입(할인)" and r["issue"] == issue.isoformat()]
+        got = tr.abcp_for(key, issue)
+        if got is None:
+            return {"status": "pending"}
+        rows = [r for r in got if r["type"] == "직접매입(할인)" and r["issue"] == issue.isoformat()]
         if rows:
             b = max(rows, key=lambda r: r["rate"] or 0)
             return {"status": "matched", "rate": b["rate"], "trade_date": b["trade"], "source": "직접매입(할인)"}
         # 당일 공시가 늦게 올라오는 경우를 위해 발행 다음 영업일까지는 대기
         return {"status": "pending" if today <= add_bdays(issue, 1) else "none"}
-    found, pf = [], False
+    found, pf, missing = [], False, False
     last = add_bdays(issue, 2)
-    T = issue
-    while T <= min(last, today):
-        if is_bday(T):
-            for r in tr.stb_on(T):
-                if r["key"] != key:
-                    continue
-                pf = pf or r["ab"] == "PF AB"
-                if r["type"] == "매출" and r["issue"] == issue.isoformat():
-                    found.append(r)
-        T += dt.timedelta(days=1)
+    for T in kofia_days(kind, issue, today):
+        got = tr.stb_for(key, T)
+        if got is None:
+            missing = True
+            continue
+        for r in got:
+            pf = pf or r["ab"] == "PF AB"
+            if r["type"] == "매출" and r["issue"] == issue.isoformat():
+                found.append(r)
     if found:
         b = max(found, key=lambda r: r["rate"] or 0)
         return {"status": "matched", "rate": b["rate"], "trade_date": b["trade"], "source": "매출", "pf": pf}
+    if missing:
+        return {"status": "pending", "pf": pf}
     return {"status": "pending" if today <= add_bdays(last, 1) else "none", "pf": pf}
 
 
@@ -161,6 +173,12 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             prev = read_json(lpath, [])  # 실패 시 직전 성공 목록으로 대체
             rows += prev
+            kr = read_json(CACHE_DIR / "kr" / f"meta_{name}.json", {}) if name == "NICE" else {}
+            if kr.get("fetched", "")[:10] >= (today - dt.timedelta(days=1)).isoformat():
+                # 국내 회선에서 오늘(또는 어제) 받아 둔 목록(tools/kr_relay.py) — 내용은 최신이므로 정상으로 표시
+                status["sources"][name] = {"ok": True, "rows": len(prev), "via": "kr", "fetched": kr["fetched"]}
+                log(name, "직접 접속 안 됨 → 국내 회선 목록", len(prev), "건 사용(", kr["fetched"], ")")
+                continue
             status["sources"][name] = {"ok": False, "error": f"{type(e).__name__}: {str(e)[:200]}",
                                        "fallback_rows": len(prev)}
             log(name, "FAIL", e, f"→ 직전 목록 {len(prev)}건 사용")
@@ -201,7 +219,7 @@ def main() -> int:
         return (0 if uncovered else 1, "".join(chr(0x10FFFF - ord(c)) for c in e["eval_date"]))
     need.sort(key=prio)
     try:
-        nice_ok = status["sources"].get("NICE", {}).get("ok")
+        nice_ok = status["sources"].get("NICE", {}).get("ok") and status["sources"]["NICE"].get("via") != "kr"
         # NICE 목록부터 못 받은 날(접속 차단)은 NICE 의견서도 받지 않는다 — 받아 둔 것은 캐시에서 그대로 씀
         parsed = op.load_all([e["doc"] for e in need if nice_ok or e["agency"] != "NICE"], log=log)
         st = getattr(op.load_all, "stats", {})
@@ -216,7 +234,7 @@ def main() -> int:
     try:
         refs = {e["ref"] for e in events if e["agency"] == "NICE" and e["ref"]
                 and any(in_win(r.get("issue_date")) for r in e["rows"])}
-        if not status["sources"].get("NICE", {}).get("ok"):
+        if not status["sources"].get("NICE", {}).get("ok") or status["sources"]["NICE"].get("via") == "kr":
             refs = set()  # NICE 목록부터 못 받은 날은 상세도 받지 않고 캐시만 쓴다(접속이 막힌 날 시간만 씀)
         nice_detail = rt.nice_details(refs)
     except Exception:  # noqa: BLE001
@@ -275,9 +293,17 @@ def main() -> int:
     for m in merged.values():
         ck = f'{m["kind"]}|{m["key"]}|{m["issue"]}'
         m["ck"] = ck
-        if mcache.get(ck, {}).get("status") not in ("matched", "none"):
+        st_ = mcache.get(ck, {}).get("status")
+        if st_ not in ("matched", "none"):
             pending_keys.append(m)
-    stb_need = [parse_date(m["issue"]) for m in pending_keys if m["kind"] == "ABSTB"]
+        elif st_ == "none":
+            # KOFIA 가 막혀 있던 날 '없음'으로 굳은 회차: 국내 회선 자료가 그 날짜들을 덮으면 다시 맞춰 본다
+            days = kofia_days(m["kind"], parse_date(m["issue"]), today)
+            if days and all(tr.covered(m["kind"], m["key"], d) for d in days):
+                pending_keys.append(m)
+    # 국내 회선 자료로 다 덮이는 회차는 직접 조회하지 않는다
+    stb_need = [parse_date(m["issue"]) for m in pending_keys if m["kind"] == "ABSTB"
+                and not all(tr.covered("ABSTB", m["key"], d) for d in kofia_days("ABSTB", parse_date(m["issue"]), today))]
     if stb_need:
         s = min(stb_need)
         while s <= today:
@@ -291,7 +317,9 @@ def main() -> int:
     keep = {m["ck"] for m in merged.values()}
     mcache = {k: v for k, v in mcache.items() if k in keep}
     write_json(mpath, mcache)
-    status["sources"]["KOFIA"] = {"ok": not tr.errors, "errors": tr.errors[:5],
+    if tr.used_offline:
+        log(f"KOFIA 국내 회선 자료 {tr.used_offline}건 사용")
+    status["sources"]["KOFIA"] = {"ok": not tr.errors, "errors": tr.errors[:5], "kr_rows": tr.used_offline,
                                  "matched": sum(1 for v in mcache.values() if v.get("status") == "matched")}
 
     # 6) 출력 --------------------------------------------------------------
