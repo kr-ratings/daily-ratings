@@ -241358,5 +241358,92 @@
   "deal_type": "대출채권 유동화",
   "asset": "대출채권",
   "obligor": "(주)태흥산업"
+ },
+ "한신평:rs20261210-19.pdf": {
+  "schedule": [
+   {
+    "series": "제12회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2026-12-10",
+    "maturity": "2027-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제13회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2027-03-10",
+    "maturity": "2027-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제14회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2027-06-10",
+    "maturity": "2027-09-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제15회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2027-09-10",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제16회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2027-12-10",
+    "maturity": "2028-03-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제17회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2028-03-10",
+    "maturity": "2028-06-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제18회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2028-06-10",
+    "maturity": "2028-09-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제19회차",
+    "kind": "ABSTB",
+    "amount": 290.0,
+    "issue": "2028-09-10",
+    "maturity": "2028-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제11회차",
+    "kind": "ABSTB",
+    "amount": 260.0,
+    "issue": "2026-09-14",
+    "maturity": "2026-12-14",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "대신증권(주)",
+  "asset_manager": "대신증권(주)",
+  "supports": [
+   {
+    "company": "대신증권",
+    "detail": "대신증권(주)의 유동성 및 신용공여"
+   }
+  ],
+  "deal_type": "PF 개발사업 관련 수익증권 유동화",
+  "asset": "펀드 C종 수익증권",
+  "obligor": null
  }
 }
