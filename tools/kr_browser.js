@@ -185,6 +185,10 @@
   W.__KRDUMP = function (from, to) {
     const L = W.__KR.lines.slice(from || 0, to == null ? undefined : to);
     const text = "KR_BEGIN\n" + L.join("\n") + "\nKR_END";
+    // KOFIA 첫 화면은 프레임 묶음이라 본문이 없음 → 빈 문서로 바꿔 띄움(window.__KR 은 그대로 남음)
+    if (!document.body || document.body.tagName === "FRAMESET") {
+      document.open(); document.write("<html><body></body></html>"); document.close();
+    }
     document.body.innerHTML = "";
     const pre = document.createElement("pre");
     pre.textContent = text;
