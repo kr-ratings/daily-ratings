@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 03:57",
+ "generated": "2026-12-15 09:08",
  "eval_window": [
   "2026-08-17",
   "2026-12-15"
@@ -15,9 +15,10 @@
    "key": "sample"
   },
   "NICE": {
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nicerating.com', port=443): Max retries exceeded with url: /disclosure/dayRatingNews.do?today=2026-12-15&secuTyp=ABS&strDate=2026-08-17&endDate=2026-12-15 (Caused by Conn",
-   "fallback_rows": 6089
+   "ok": true,
+   "rows": 5543,
+   "via": "kr",
+   "fetched": "2026-12-15 08:19"
   },
   "한신평": {
    "ok": true,
@@ -29,19 +30,15 @@
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1675,
-   "missing": 53,
+   "docs": 1653,
+   "missing": 44,
    "kr_blocked": false
   },
   "KOFIA": {
-   "ok": false,
-   "errors": [
-    "KOFIA 전단채 2026-12-09~2026-12-15: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x794160c13c50>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))",
-    "KOFIA ABCP 2026-12-11: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x794160c488c0>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))",
-    "KOFIA ABCP 2026-12-14: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x794160c48fe0>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))",
-    "KOFIA ABCP 2026-12-15: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x794160c13cb0>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
-   ],
-   "matched": 246
+   "ok": true,
+   "errors": [],
+   "kr_rows": 1428,
+   "matched": 583
   }
  }
 }
