@@ -39,6 +39,17 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y poppler-utils
           pip install -r requirements.txt
 
+      - name: 국내 회선 자료 붙이기
+        if: github.event_name != 'push'
+        # NICE · KOFIA 는 이 실행(해외 회선)에서 열리지 않아, 국내 회선에서 받아 kr-cache 브랜치에 올려 둔 자료를 붙인다
+        run: |
+          if git fetch -q --depth=1 origin kr-cache 2>/dev/null; then
+            mkdir -p /tmp/kr-cache && git archive FETCH_HEAD | tar -x -C /tmp/kr-cache
+            python3 tools/kr_relay.py unpack /tmp/kr-cache || true
+          else
+            echo "kr-cache 브랜치 없음"
+          fi
+
       - name: 데이터 수집
         if: github.event_name != 'push'
         # 평소 5~8분. 멈추면 2시간 동안 다음 예약 실행까지 막으므로 40분에서 끊는다(이때는 자료를 올리지 않음)
