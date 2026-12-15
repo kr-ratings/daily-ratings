@@ -242135,5 +242135,168 @@
   "deal_type": "카드대금채권 유동화",
   "asset": "카드대금채권 참가계약에 따른 참가권",
   "obligor": null
+ },
+ "한기평:5ahVXI1.2abIaMheG9r98wv9cIHqR@shbm4T3CpaLGk=": {
+  "schedule": [
+   {
+    "series": "제16회",
+    "kind": "ABSTB",
+    "amount": 300.0,
+    "issue": "2026-12-15",
+    "maturity": "2027-03-15",
+    "grade": "A1"
+   },
+   {
+    "series": "제17회",
+    "kind": "ABSTB",
+    "amount": 500.0,
+    "issue": "2026-12-15",
+    "maturity": "2027-03-15",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "키움증권(주)",
+  "asset_manager": "키움증권(주)",
+  "supports": [
+   {
+    "company": "신한카드",
+    "detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+   }
+  ],
+  "deal_type": "카드대금채권 유동화",
+  "asset": "카드대금채권 참가계약에 따른 참가권",
+  "obligor": null
+ },
+ "한기평:uw@Ce8hMsl9roBqQ0B04AJTmM7x5pZalA6f2f8mQpng=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 100.0,
+    "issue": "2026-12-15",
+    "maturity": "2027-01-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 100.0,
+    "issue": "2027-01-08",
+    "maturity": "2027-03-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 100.0,
+    "issue": "2027-03-08",
+    "maturity": "2027-04-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 100.0,
+    "issue": "2027-04-08",
+    "maturity": "2027-06-08",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "(주)BNK투자증권",
+  "asset_manager": "(주)BNK투자증권",
+  "supports": [
+   {
+    "company": "BNK투자증권",
+    "detail": "㈜BNK투자증권의 사모사채 인수 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "(주)케이알파트너스"
+ },
+ "한기평:DiGT9ylEO7q9qLXr4W6FWR51thd.HpJPTeiDrVdkB6g=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 450.0,
+    "issue": "2026-12-15",
+    "maturity": "2027-03-15",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "흥국증권(주)",
+  "asset_manager": "흥국증권(주)",
+  "supports": [
+   {
+    "company": "현대엔지니어링",
+    "detail": "현대엔지니어링㈜의 연대보증"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "(주)센트럴시티"
+ },
+ "한기평:wXUGJj2bYxxmGM@xxp16C.b1DVTbvHz91gJetxtIhXI=": {
+  "schedule": [
+   {
+    "series": "제7-1회",
+    "kind": "ABCP",
+    "amount": 3.26,
+    "issue": "2026-12-14",
+    "maturity": "2027-12-06",
+    "grade": "A1"
+   },
+   {
+    "series": "제7-2회",
+    "kind": "ABCP",
+    "amount": 5.22,
+    "issue": "2026-12-14",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:TYJvXYoEEnwOCFk5fB0hN2vsAMOjzfTGreyzMmRF8jU=": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 2.67,
+    "issue": "2026-12-14",
+    "maturity": "2027-12-06",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:1sYttbb5TCgHFW1xqvnrf3DaxBTWj29jh4Qp4NMwsY8=": {
+  "schedule": [
+   {
+    "series": "제6회",
+    "kind": "ABCP",
+    "amount": 1.82,
+    "issue": "2026-12-14",
+    "maturity": "2027-12-06",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한양증권(주)",
+  "asset_manager": "한양증권(주)",
+  "supports": [],
+  "deal_type": "정기예금 유동화",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
  }
 }

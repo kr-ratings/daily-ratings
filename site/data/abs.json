@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 09:08",
+ "generated": "2026-12-15 12:13",
  "eval_window": [
   "2026-08-17",
   "2026-12-15"
@@ -585,6 +585,48 @@
    }
   },
   {
+   "spc": "센트럴센텀제일차",
+   "kind": "ABSTB",
+   "series": "제1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-03-15",
+   "days": 90,
+   "amount": 450.0,
+   "arranger": "흥국증권",
+   "asset_manager": "흥국증권",
+   "supports": [
+    {
+     "company": "현대엔지니어링",
+     "summary": "연대보증",
+     "detail": "현대엔지니어링㈜의 연대보증"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "대출채권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=DiGT9ylEO7q9qLXr4W6FWR51thd.HpJPTeiDrVdkB6g%3D&encSvcSeqNo=c4wc9vbMQhrdA7iGbhI0tQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240848&compNm=%EC%84%BC%ED%8A%B8%EB%9F%B4%EC%84%BC%ED%85%80%EC%A0%9C%EC%9D%BC%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
    "spc": "세아디비제팔차",
    "kind": "ABSTB",
    "series": "제1회",
@@ -627,6 +669,90 @@
    }
   },
   {
+   "spc": "비에스에프플러스제이차",
+   "kind": "ABSTB",
+   "series": "제17회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-03-15",
+   "days": 90,
+   "amount": 500.0,
+   "arranger": "키움증권",
+   "asset_manager": "키움증권",
+   "supports": [
+    {
+     "company": "신한카드",
+     "summary": "카드대금 참가",
+     "detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "카드대금채권 유동화",
+   "asset": "카드대금채권 참가계약에 따른 참가권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=5ahVXI1.2abIaMheG9r98wv9cIHqR%40shbm4T3CpaLGk%3D&encSvcSeqNo=iXb8XU39kOMb5g%40Hd2vJCQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235886&compNm=%EB%B9%84%EC%97%90%EC%8A%A4%EC%97%90%ED%94%84%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%9C%EC%9D%B4%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "비에스에프플러스제이차",
+   "kind": "ABSTB",
+   "series": "제16회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-03-15",
+   "days": 90,
+   "amount": 300.0,
+   "arranger": "키움증권",
+   "asset_manager": "키움증권",
+   "supports": [
+    {
+     "company": "신한카드",
+     "summary": "카드대금 참가",
+     "detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "카드대금채권 유동화",
+   "asset": "카드대금채권 참가계약에 따른 참가권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=5ahVXI1.2abIaMheG9r98wv9cIHqR%40shbm4T3CpaLGk%3D&encSvcSeqNo=iXb8XU39kOMb5g%40Hd2vJCQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235886&compNm=%EB%B9%84%EC%97%90%EC%8A%A4%EC%97%90%ED%94%84%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%9C%EC%9D%B4%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
    "spc": "마이트한남제일차",
    "kind": "ABSTB",
    "series": "제13회차",
@@ -662,6 +788,48 @@
     {
      "agency": "NICE",
      "url": "https://www.nicerating.com/common/fileDown.do?docId=84a9a281-95a4-4788-a734-b109b6492a8f"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "마운트메디슨",
+   "kind": "ABSTB",
+   "series": "제1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
+    }
+   ],
+   "agencies": [
+    "한기평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-01-08",
+   "days": 24,
+   "amount": 100.0,
+   "arranger": "BNK투자증권",
+   "asset_manager": "BNK투자증권",
+   "supports": [
+    {
+     "company": "BNK투자증권",
+     "summary": "사모사채 인수확약",
+     "detail": "㈜BNK투자증권의 사모사채 인수 의무"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "대출채권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=uw%40Ce8hMsl9roBqQ0B04AJTmM7x5pZalA6f2f8mQpng%3D&encSvcSeqNo=9wEoaHUOGOaQah34vu0IIw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240844&compNm=%EB%A7%88%EC%9A%B4%ED%8A%B8%EB%A9%94%EB%94%94%EC%8A%A8%28%EC%A3%BC%29"
     }
    ],
    "kofia": {
@@ -947,12 +1115,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-11"
+    },
+    {
      "agency": "한신평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "한기평",
     "한신평"
    ],
    "issue_date": "2026-12-14",
@@ -971,8 +1145,12 @@
    "pf": "일반",
    "deal_type": "CDO(정기예금 유동화)",
    "asset": "특정금전신탁 수익권",
-   "detail_source": "한신평",
+   "detail_source": "한기평",
    "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=TYJvXYoEEnwOCFk5fB0hN2vsAMOjzfTGreyzMmRF8jU%3D&encSvcSeqNo=M2tU7x.Mh0ajOpC6t7DU0w%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=234434&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%98%A4%EC%8B%AD%EC%9C%A1%EC%B0%A8%28%EC%A3%BC%29"
+    },
     {
      "agency": "한신평",
      "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-32.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%98%A4%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261214"
@@ -991,12 +1169,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-11"
+    },
+    {
      "agency": "한신평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "한기평",
     "한신평"
    ],
    "issue_date": "2026-12-14",
@@ -1015,8 +1199,12 @@
    "pf": "일반",
    "deal_type": "CDO(정기예금 유동화)",
    "asset": "특정금전신탁 수익권",
-   "detail_source": "한신평",
+   "detail_source": "한기평",
    "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=wXUGJj2bYxxmGM%40xxp16C.b1DVTbvHz91gJetxtIhXI%3D&encSvcSeqNo=%40BtN7RlU%40eADD1SlWMrFtw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=227560&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%82%BC%EC%8B%AD%EC%98%A4%EC%B0%A8%28%EC%A3%BC%29"
+    },
     {
      "agency": "한신평",
      "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-33.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%82%BC%EC%8B%AD%EC%98%A4%EC%B0%A8&writedate=20261214"
@@ -1035,12 +1223,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-11"
+    },
+    {
      "agency": "한신평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "한기평",
     "한신평"
    ],
    "issue_date": "2026-12-14",
@@ -1059,8 +1253,12 @@
    "pf": "일반",
    "deal_type": "CDO(정기예금 유동화)",
    "asset": "특정금전신탁 수익권",
-   "detail_source": "한신평",
+   "detail_source": "한기평",
    "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=wXUGJj2bYxxmGM%40xxp16C.b1DVTbvHz91gJetxtIhXI%3D&encSvcSeqNo=%40BtN7RlU%40eADD1SlWMrFtw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=227560&compNm=%ED%95%9C%EC%86%94%EC%A0%9C%EC%82%BC%EC%8B%AD%EC%98%A4%EC%B0%A8%28%EC%A3%BC%29"
+    },
     {
      "agency": "한신평",
      "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-33.pdf&fileTitle=%ED%95%9C%EC%86%94%EC%A0%9C%EC%82%BC%EC%8B%AD%EC%98%A4%EC%B0%A8&writedate=20261214"
@@ -2737,12 +2935,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-11"
+    },
+    {
      "agency": "한신평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "한기평",
     "한신평"
    ],
    "issue_date": "2026-12-14",
@@ -2761,8 +2965,12 @@
    "pf": "일반",
    "deal_type": "CDO(정기예금 유동화)",
    "asset": "특정금전신탁 수익권",
-   "detail_source": "한신평",
+   "detail_source": "한기평",
    "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=1sYttbb5TCgHFW1xqvnrf3DaxBTWj29jh4Qp4NMwsY8%3D&encSvcSeqNo=7V5NL9LAs6Xk9HoM1OyX0w%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235532&compNm=%EC%86%94%ED%8E%B8%ED%95%9C%EC%A0%9C%EC%9D%B4%EC%B0%A8%28%EC%A3%BC%29"
+    },
     {
      "agency": "한신평",
      "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-41.pdf&fileTitle=%EC%86%94%ED%8E%B8%ED%95%9C%EC%A0%9C%EC%9D%B4%EC%B0%A8&writedate=20261214"
