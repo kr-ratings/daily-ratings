@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 12:13",
+ "generated": "2026-12-15 13:44",
  "eval_window": [
   "2026-08-17",
   "2026-12-15"
@@ -16,13 +16,13 @@
   },
   "NICE": {
    "ok": true,
-   "rows": 5543,
+   "rows": 5561,
    "via": "kr",
-   "fetched": "2026-12-15 08:19"
+   "fetched": "2026-12-15 13:42"
   },
   "한신평": {
    "ok": true,
-   "rows": 1016
+   "rows": 1017
   },
   "한기평": {
    "ok": true,
@@ -30,17 +30,15 @@
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1659,
+   "docs": 1660,
    "missing": 44,
    "kr_blocked": false
   },
   "KOFIA": {
-   "ok": false,
-   "errors": [
-    "KOFIA 전단채 2026-12-15~2026-12-15: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x76d64a9c5e80>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
-   ],
-   "kr_rows": 474,
-   "matched": 583
+   "ok": true,
+   "errors": [],
+   "kr_rows": 478,
+   "matched": 584
   }
  }
 }

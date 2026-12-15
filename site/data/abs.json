@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 12:13",
+ "generated": "2026-12-15 13:44",
  "eval_window": [
   "2026-08-17",
   "2026-12-15"
@@ -162,12 +162,18 @@
    "grade": "A2",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A2",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A2",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -186,7 +192,7 @@
    "pf": "일반",
    "deal_type": "카드대금채권 유동화",
    "asset": "카드대금채권 참가계약에 따른 참가권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -675,12 +681,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -699,7 +711,7 @@
    "pf": "일반",
    "deal_type": "카드대금채권 유동화",
    "asset": "카드대금채권 참가계약에 따른 참가권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -717,12 +729,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -741,7 +759,7 @@
    "pf": "일반",
    "deal_type": "카드대금채권 유동화",
    "asset": "카드대금채권 참가계약에 따른 참가권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -797,9 +815,14 @@
   {
    "spc": "마운트메디슨",
    "kind": "ABSTB",
-   "series": "제1회",
+   "series": "제1회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -807,6 +830,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -825,7 +849,7 @@
    "pf": "PF",
    "deal_type": "PF Loan 유동화",
    "asset": "대출채권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -939,12 +963,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -963,7 +993,7 @@
    "pf": "일반",
    "deal_type": "대출채권 유동화",
    "asset": "대출채권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -1013,7 +1043,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 5.25,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -3309,23 +3341,40 @@
      "agency": "NICE",
      "grade": "A1",
      "eval_date": "2026-12-14"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
-    "NICE"
+    "NICE",
+    "한신평"
    ],
    "issue_date": "2026-12-14",
    "maturity": "2027-12-03",
    "days": 354,
    "amount": 7.39,
    "arranger": "엔에이치투자증권",
-   "asset_manager": null,
-   "supports": [],
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "신한은행",
+     "summary": "정기예금",
+     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
+    }
+   ],
    "pf": "일반",
-   "deal_type": null,
-   "asset": "정기예금(원화)",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
    "detail_source": "NICE",
-   "reports": [],
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-28.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261214"
+    }
+   ],
    "kofia": {
     "rate": 4.6,
     "trade_date": "2026-12-14",
@@ -3342,23 +3391,40 @@
      "agency": "NICE",
      "grade": "A1",
      "eval_date": "2026-12-14"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-14"
     }
    ],
    "agencies": [
-    "NICE"
+    "NICE",
+    "한신평"
    ],
    "issue_date": "2026-12-14",
    "maturity": "2027-06-10",
    "days": 178,
    "amount": 2400.0,
    "arranger": "엔에이치투자증권",
-   "asset_manager": null,
-   "supports": [],
+   "asset_manager": "엔에이치투자증권",
+   "supports": [
+    {
+     "company": "신한은행",
+     "summary": "정기예금",
+     "detail": "(주)신한은행의 정기예금 원리금 지급의무"
+    }
+   ],
    "pf": "일반",
-   "deal_type": null,
-   "asset": "정기예금(원화)",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
    "detail_source": "NICE",
-   "reports": [],
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261214-28.pdf&fileTitle=%EB%93%9C%EB%9E%98%EA%B3%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%A0%9C%EC%9C%A1%EC%B0%A8&writedate=20261214"
+    }
+   ],
    "kofia": {
     "rate": 4.6,
     "trade_date": "2026-12-14",
