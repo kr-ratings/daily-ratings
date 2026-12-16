@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 07:54",
+ "generated": "2026-12-16 12:13",
  "eval_window": [
   "2026-08-18",
   "2026-12-16"
@@ -16,12 +16,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-16",
@@ -40,7 +46,7 @@
    "pf": "일반",
    "deal_type": "카드대금채권 유동화",
    "asset": "카드대금채권 참가계약에 따른 권리",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -193,6 +199,37 @@
      "url": "https://www.nicerating.com/common/fileDown.do?docId=fb00507e-646e-40a8-af3c-4a689e4e3191"
     }
    ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "유토피아퍼플",
+   "kind": "ABSTB",
+   "series": "1회차",
+   "grade": "A2",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A2",
+     "eval_date": "2026-12-15"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-16",
+   "maturity": "2027-03-16",
+   "days": 90,
+   "amount": 200.0,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [],
    "kofia": {
     "status": "pending"
    }
@@ -569,7 +606,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -621,7 +660,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -711,7 +752,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -763,15 +806,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.25,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
    "spc": "제일하모니제3차",
    "kind": "ABCP",
-   "series": "제2-2회",
+   "series": "제2-2회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -779,6 +829,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -786,12 +837,12 @@
    "days": 364,
    "amount": 7.63,
    "arranger": "부국증권",
-   "asset_manager": "부국증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -799,15 +850,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
    "spc": "제일하모니제3차",
    "kind": "ABCP",
-   "series": "제2-1회",
+   "series": "제2-1회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -815,6 +873,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -822,12 +881,12 @@
    "days": 182,
    "amount": 2400.0,
    "arranger": "부국증권",
-   "asset_manager": "부국증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -835,15 +894,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
    "spc": "제일하모니제3차",
    "kind": "ABSTB",
-   "series": "제1회",
+   "series": "제1회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -851,6 +917,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -858,12 +925,12 @@
    "days": 1,
    "amount": 650.0,
    "arranger": "부국증권",
-   "asset_manager": "부국증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -871,7 +938,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 3.35,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -907,7 +976,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.0,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -917,25 +988,31 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
    "maturity": "2027-11-03",
    "days": 323,
    "amount": 4.5,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "arranger": null,
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -943,7 +1020,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -953,25 +1032,31 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
    "maturity": "2027-05-17",
    "days": 153,
    "amount": 1700.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "arranger": null,
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -979,7 +1064,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -989,25 +1076,31 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
    "maturity": "2027-07-15",
    "days": 212,
    "amount": 200.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "arranger": null,
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -1015,7 +1108,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1025,25 +1120,31 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
    "maturity": "2027-08-17",
    "days": 245,
    "amount": 500.0,
-   "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "arranger": null,
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -1051,7 +1152,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1103,7 +1206,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1186,7 +1291,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1234,7 +1341,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.53,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1282,7 +1391,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.18,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1324,7 +1435,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 5.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1376,7 +1489,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 3.751,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1428,15 +1543,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
    "spc": "신한사랑제8차",
    "kind": "ABCP",
-   "series": "제7-2회",
+   "series": "제7-2회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -1444,6 +1566,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -1451,12 +1574,12 @@
    "days": 360,
    "amount": 7.41,
    "arranger": "부국증권",
-   "asset_manager": "부국증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -1464,15 +1587,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
    "spc": "신한사랑제8차",
    "kind": "ABCP",
-   "series": "제7-1회",
+   "series": "제7-1회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한기평",
      "grade": "A1",
@@ -1480,6 +1610,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -1487,12 +1618,12 @@
    "days": 178,
    "amount": 2400.0,
    "arranger": "부국증권",
-   "asset_manager": "부국증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -1500,7 +1631,109 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
+   }
+  },
+  {
+   "spc": "신디제십육차",
+   "kind": "ABCP",
+   "series": "제4-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    }
+   ],
+   "agencies": [
+    "NICE",
+    "한신평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-11-09",
+   "days": 329,
+   "amount": 2150.0,
+   "arranger": "비엔케이투자증권",
+   "asset_manager": "비엔케이투자증권",
+   "supports": [
+    {
+     "company": "농협은행",
+     "summary": "정기예금",
+     "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261215-21.pdf&fileTitle=%EC%8B%A0%EB%94%94%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261215"
+    }
+   ],
+   "kofia": {
+    "rate": 4.06,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
+   }
+  },
+  {
+   "spc": "신디제십육차",
+   "kind": "ABCP",
+   "series": "제4-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    }
+   ],
+   "agencies": [
+    "NICE",
+    "한신평"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-08-10",
+   "days": 238,
+   "amount": 300.0,
+   "arranger": "비엔케이투자증권",
+   "asset_manager": "비엔케이투자증권",
+   "supports": [
+    {
+     "company": "농협은행",
+     "summary": "정기예금",
+     "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "CDO(정기예금 유동화)",
+   "asset": "특정금전신탁 수익권",
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261215-21.pdf&fileTitle=%EC%8B%A0%EB%94%94%EC%A0%9C%EC%8B%AD%EC%9C%A1%EC%B0%A8&writedate=20261215"
+    }
+   ],
+   "kofia": {
+    "rate": 4.06,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1552,7 +1785,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.35,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1642,7 +1877,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1690,7 +1927,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -1747,7 +1986,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.75,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1804,7 +2045,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.75,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1861,7 +2104,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.75,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1918,7 +2163,75 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.4,
+    "trade_date": "2026-12-15",
+    "source": "매출"
+   }
+  },
+  {
+   "spc": "베어버드제팔차",
+   "kind": "ABCP",
+   "series": "제3-2회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-11-05",
+   "days": 325,
+   "amount": 6.04,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [],
+   "kofia": {
+    "rate": 4.6,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
+   }
+  },
+  {
+   "spc": "베어버드제팔차",
+   "kind": "ABCP",
+   "series": "제3-1회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-15",
+   "maturity": "2027-05-10",
+   "days": 146,
+   "amount": 2400.0,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [],
+   "kofia": {
+    "rate": 4.6,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -2008,7 +2321,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.25,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -2044,7 +2359,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.0,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -2092,7 +2409,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.39,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -2140,7 +2459,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.39,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -2188,15 +2509,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
    "spc": "디비아폴로제삼십일차",
    "kind": "ABSTB",
-   "series": "제14회",
+   "series": "14회차",
    "grade": "A2",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A2",
+     "eval_date": "2026-12-14"
+    },
     {
      "agency": "한기평",
      "grade": "A2",
@@ -2204,6 +2532,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -2222,7 +2551,7 @@
    "pf": "PF",
    "deal_type": "PF Loan 유동화",
    "asset": "대출채권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -2274,15 +2603,22 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 5.5,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
    "spc": "농협사랑제5차",
    "kind": "ABCP",
-   "series": "제4-3회",
+   "series": "제4-3회차",
    "grade": "A1",
    "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
     {
      "agency": "한신평",
      "grade": "A1",
@@ -2290,6 +2626,7 @@
     }
    ],
    "agencies": [
+    "NICE",
     "한신평"
    ],
    "issue_date": "2026-12-15",
@@ -2308,7 +2645,7 @@
    "pf": "일반",
    "deal_type": "CDO(정기예금 유동화)",
    "asset": "특정금전신탁 수익권",
-   "detail_source": "한신평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한신평",
@@ -2316,7 +2653,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.06,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -2326,12 +2665,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -2339,12 +2684,12 @@
    "days": 321,
    "amount": 6.5,
    "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -2352,7 +2697,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -2362,12 +2709,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-15"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-15"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-15",
@@ -2375,12 +2728,12 @@
    "days": 156,
    "amount": 2400.0,
    "arranger": "유진투자증권",
-   "asset_manager": "유진투자증권",
+   "asset_manager": null,
    "supports": [],
    "pf": "일반",
-   "deal_type": "정기예금 유동화",
-   "asset": "특정금전신탁 수익권",
-   "detail_source": "한기평",
+   "deal_type": null,
+   "asset": "정기예금(원화)",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -2388,7 +2741,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.5,
+    "trade_date": "2026-12-15",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -6005,7 +6360,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-15",
+    "source": "매출"
    }
   },
   {
@@ -8453,7 +8810,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
