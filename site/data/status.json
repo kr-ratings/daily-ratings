@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 18:13",
+ "generated": "2026-12-16 23:10",
  "eval_window": [
   "2026-08-18",
   "2026-12-16"
@@ -37,11 +37,10 @@
   "KOFIA": {
    "ok": false,
    "errors": [
-    "KOFIA 전단채 2026-11-27~2026-12-03: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x738875bf11c0>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
+    "KOFIA 전단채 2026-11-27~2026-12-03: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x705b805fe750>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
    ],
-   "kr_rows": 511,
+   "kr_rows": 485,
    "matched": 628
   }
- },
- "rates_updated": "2026-12-16 21:41"
+ }
 }
