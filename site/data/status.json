@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 12:13",
+ "generated": "2026-12-17 18:13",
  "eval_window": [
   "2026-08-19",
   "2026-12-17"
@@ -11,36 +11,36 @@
  "sources": {
   "ECOS": {
    "ok": true,
-   "asof": "2026-12-16",
+   "asof": "2026-12-17",
    "key": "sample"
   },
   "NICE": {
    "ok": true,
-   "rows": 5639,
+   "rows": 5674,
    "via": "kr",
-   "fetched": "2026-12-17 11:51"
+   "fetched": "2026-12-17 17:51"
   },
   "한신평": {
    "ok": true,
-   "rows": 1033
+   "rows": 1053
   },
   "한기평": {
    "ok": true,
-   "rows": 1532
+   "rows": 1551
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1683,
+   "docs": 1713,
    "missing": 44,
    "kr_blocked": false
   },
   "KOFIA": {
    "ok": false,
    "errors": [
-    "KOFIA 전단채 2026-12-17~2026-12-17: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x7ff5b12bec60>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
+    "KOFIA 전단채 2026-12-17~2026-12-17: HTTPSConnectionPool(host='www.kofiabond.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x7035052f6ff0>, 'Connection to www.kofiabond.or.kr timed out. (connect timeout=15)'))"
    ],
-   "kr_rows": 508,
-   "matched": 608
+   "kr_rows": 494,
+   "matched": 623
   }
  }
 }
