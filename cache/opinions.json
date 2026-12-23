@@ -252136,5 +252136,867 @@
   "deal_type": "CDO(정기예금 유동화)",
   "asset": "특정금전신탁 수익권",
   "obligor": null
+ },
+ "한신평:rs20261223-8.pdf": {
+  "schedule": [
+   {
+    "series": "제1회차",
+    "kind": "ABSTB",
+    "amount": 216.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회차",
+    "kind": "ABSTB",
+    "amount": 700.0,
+    "issue": "2027-01-04",
+    "maturity": "2027-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회차",
+    "kind": "ABSTB",
+    "amount": 916.0,
+    "issue": "2027-03-23",
+    "maturity": "2027-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회차",
+    "kind": "ABSTB",
+    "amount": 912.8,
+    "issue": "2027-06-23",
+    "maturity": "2027-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회차",
+    "kind": "ABSTB",
+    "amount": 909.6,
+    "issue": "2027-09-23",
+    "maturity": "2027-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회차",
+    "kind": "ABSTB",
+    "amount": 906.4,
+    "issue": "2027-12-23",
+    "maturity": "2028-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회차",
+    "kind": "ABSTB",
+    "amount": 903.2,
+    "issue": "2028-03-23",
+    "maturity": "2028-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회차",
+    "kind": "ABSTB",
+    "amount": 900.0,
+    "issue": "2028-06-23",
+    "maturity": "2028-09-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제9-1회차",
+    "kind": "ABSTB",
+    "amount": 900.0,
+    "issue": "2028-09-25",
+    "maturity": "2028-11-09",
+    "grade": "A1"
+   },
+   {
+    "series": "제9-2회차",
+    "kind": "ABSTB",
+    "amount": 900.0,
+    "issue": "2028-11-09",
+    "maturity": "2028-12-26",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "(주)우리투자증권",
+  "asset_manager": "(주)우리투자증권",
+  "supports": [
+   {
+    "company": "우리투자증권",
+    "detail": "(주)우리투자증권의 기업어음증권 매입 및 신용공여약정"
+   }
+  ],
+  "deal_type": "대출채권 유동화",
+  "asset": "대출채권",
+  "obligor": null
+ },
+ "한신평:rs20261217-60.pdf": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 350.0,
+    "issue": "2026-12-17",
+    "maturity": "2026-12-22",
+    "grade": "A1"
+   },
+   {
+    "series": "제9-1회",
+    "kind": "ABCP",
+    "amount": 1250.0,
+    "issue": "2026-12-17",
+    "maturity": "2027-11-09",
+    "grade": "A1"
+   },
+   {
+    "series": "제9-2회",
+    "kind": "ABCP",
+    "amount": 1200.0,
+    "issue": "2026-12-17",
+    "maturity": "2027-12-10",
+    "grade": "A1"
+   },
+   {
+    "series": "제7-2회",
+    "kind": "ABCP",
+    "amount": 3.96,
+    "issue": "2026-06-02",
+    "maturity": "2027-04-15",
+    "grade": "A1"
+   },
+   {
+    "series": "제8-2회",
+    "kind": "ABCP",
+    "amount": 2.24,
+    "issue": "2026-06-23",
+    "maturity": "2027-04-15",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "부국증권(주)",
+  "asset_manager": "부국증권(주)",
+  "supports": [
+   {
+    "company": "농협은행",
+    "detail": "농협은행(주)의 정기예금 원리금 지급의무"
+   }
+  ],
+  "deal_type": "CDO(정기예금 유동화)",
+  "asset": "특정금전신탁 수익권",
+  "obligor": null
+ },
+ "한기평:aKjbVvETqnH58zhbvTUNGsv73GiCtBGJIsdng@kTXWk=": {
+  "schedule": [
+   {
+    "series": "제2-2회",
+    "kind": "ABSTB",
+    "amount": 990.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-03-23",
+    "grade": "A2+"
+   }
+  ],
+  "arranger": "한국투자증권(주)",
+  "asset_manager": "한국투자증권(주)",
+  "supports": [
+   {
+    "company": "한화",
+    "detail": "㈜한화의 자금보충(미이행시 유동화증권 채무인수) 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "에이치밸류(주)"
+ },
+ "한기평:HTNhmvixbnXp7fDO9kNeJscai8uOBbE6S9R4ILqdZak=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-01-08",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-01-08",
+    "maturity": "2027-01-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-01-25",
+    "maturity": "2027-02-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-02-23",
+    "maturity": "2027-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-03-23",
+    "maturity": "2027-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-06-23",
+    "maturity": "2027-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-09-23",
+    "maturity": "2027-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2027-12-23",
+    "maturity": "2028-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제9회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2028-03-23",
+    "maturity": "2028-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제10회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2028-06-23",
+    "maturity": "2028-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제11회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2028-09-23",
+    "maturity": "2028-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제12회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2028-12-23",
+    "maturity": "2029-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제13회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2029-03-23",
+    "maturity": "2029-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제14회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2029-06-23",
+    "maturity": "2029-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제15회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2029-09-23",
+    "maturity": "2029-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제16회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2029-12-23",
+    "maturity": "2030-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제17회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2030-03-23",
+    "maturity": "2030-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제18회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2030-06-23",
+    "maturity": "2030-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제19회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2030-09-23",
+    "maturity": "2030-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제20회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2030-12-23",
+    "maturity": "2031-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제21회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2031-03-23",
+    "maturity": "2031-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제22회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2031-06-23",
+    "maturity": "2031-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제23회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2031-09-23",
+    "maturity": "2031-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제24회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2031-12-23",
+    "maturity": "2032-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제25회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2032-03-23",
+    "maturity": "2032-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제26회",
+    "kind": "ABSTB",
+    "amount": 600.0,
+    "issue": "2032-06-23",
+    "maturity": "2032-07-23",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한국투자증권(주)",
+  "asset_manager": "한국투자증권(주)",
+  "supports": [
+   {
+    "company": "한국투자증권",
+    "detail": "한국투자증권㈜의 대출채권 매입, 사모사채 인수 및 자금보충 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "(주)신촌에이텐피에프브이"
+ },
+ "한기평:bCaZCCdZTIJMb4IHumZBnxuv8P9n.vrDbC9ItHW2K6U=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 878.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-02-26",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "현대차증권(주)",
+  "asset_manager": "현대차증권(주)",
+  "supports": [
+   {
+    "company": "현대엔지니어링",
+    "detail": "현대엔지니어링㈜의 자금보충(미이행시 채무인수) 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권(자산유동화대출)",
+  "obligor": "에이치엠오송제일차(주)"
+ },
+ "한기평:ENeZdLxOVP3RHquFTDGXzgJbdPglMVN2y4dR1NAzUn0=": {
+  "schedule": [
+   {
+    "series": "제25-1회",
+    "kind": "ABSTB",
+    "amount": 477.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-03-23",
+    "grade": "A2+"
+   },
+   {
+    "series": "제30회",
+    "kind": "ABSTB",
+    "amount": 432.0,
+    "issue": "2026-12-24",
+    "maturity": "2027-03-24",
+    "grade": "A2+"
+   }
+  ],
+  "arranger": "DB증권(주)",
+  "asset_manager": "DB증권(주)",
+  "supports": [
+   {
+    "company": "현대카드",
+    "detail": "참가계약 거래상대방인 현대카드㈜의 신용도"
+   }
+  ],
+  "deal_type": "카드대금채권 유동화",
+  "asset": "카드대금채권 참가계약에 따른 참가권",
+  "obligor": null
+ },
+ "한기평:QU80rOvAaMO7e8OafDkaJPfkUzl7bDXXHdHO.lx5Rpw=": {
+  "schedule": [
+   {
+    "series": "제1-1회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-01-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제1-2회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2027-01-25",
+    "maturity": "2027-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2027-03-23",
+    "maturity": "2027-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2027-06-23",
+    "maturity": "2027-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2027-09-23",
+    "maturity": "2027-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2027-12-23",
+    "maturity": "2028-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2028-03-23",
+    "maturity": "2028-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2028-06-23",
+    "maturity": "2028-09-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2028-09-25",
+    "maturity": "2028-12-26",
+    "grade": "A1"
+   },
+   {
+    "series": "제9회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2028-12-26",
+    "maturity": "2029-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제10회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2029-03-23",
+    "maturity": "2029-06-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제11회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2029-06-25",
+    "maturity": "2029-09-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제12회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2029-09-25",
+    "maturity": "2029-12-24",
+    "grade": "A1"
+   },
+   {
+    "series": "제13회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2029-12-24",
+    "maturity": "2030-03-25",
+    "grade": "A1"
+   },
+   {
+    "series": "제14회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2030-03-25",
+    "maturity": "2030-06-24",
+    "grade": "A1"
+   },
+   {
+    "series": "제15회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2030-06-24",
+    "maturity": "2030-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제16회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2030-09-23",
+    "maturity": "2030-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제17회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2030-12-23",
+    "maturity": "2031-03-24",
+    "grade": "A1"
+   },
+   {
+    "series": "제18회",
+    "kind": "ABSTB",
+    "amount": 200.0,
+    "issue": "2031-03-24",
+    "maturity": "2031-06-23",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "교보증권(주)",
+  "asset_manager": "교보증권(주)",
+  "supports": [
+   {
+    "company": "교보증권",
+    "detail": "교보증권(주)의 대출채권 매입, 자금보충 및 사모사채 인수 의무"
+   }
+  ],
+  "deal_type": "PF Loan 유동화",
+  "asset": "대출채권",
+  "obligor": "더린시티(주)"
+ },
+ "한기평:AGmCe@Vt4Ht3WfU4eiA6pAD6QY5Vm.twvlf4Oev8tnk=": {
+  "schedule": [
+   {
+    "series": "제1-37회",
+    "kind": "ABCP",
+    "amount": 108.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-03-02",
+    "grade": "A1"
+   },
+   {
+    "series": "제1-38회",
+    "kind": "ABCP",
+    "amount": 108.0,
+    "issue": "2027-03-02",
+    "maturity": "2027-05-31",
+    "grade": "A1"
+   },
+   {
+    "series": "제1-39회",
+    "kind": "ABCP",
+    "amount": 108.0,
+    "issue": "2027-05-31",
+    "maturity": "2027-08-31",
+    "grade": "A1"
+   },
+   {
+    "series": "제1-40회",
+    "kind": "ABCP",
+    "amount": 108.0,
+    "issue": "2027-08-31",
+    "maturity": "2027-09-30",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "신한투자증권(주)",
+  "asset_manager": "신한투자증권(주)",
+  "supports": [
+   {
+    "company": "신한투자증권",
+    "detail": "신한투자증권(주)의 자금보충 의무"
+   }
+  ],
+  "deal_type": "대출채권 유동화",
+  "asset": "대출채권",
+  "obligor": null
+ },
+ "한기평:WBui9dVRpXXoz0EaO1NbvG2lS6S7ry.90XIZL@WsRqQ=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2026-12-23",
+    "maturity": "2027-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2027-03-23",
+    "maturity": "2027-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2027-06-23",
+    "maturity": "2027-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2027-09-23",
+    "maturity": "2027-12-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2027-12-23",
+    "maturity": "2028-03-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2028-03-23",
+    "maturity": "2028-06-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2028-06-23",
+    "maturity": "2028-09-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회",
+    "kind": "ABSTB",
+    "amount": 298.62,
+    "issue": "2028-09-23",
+    "maturity": "2028-12-23",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "한국투자증권(주)",
+  "asset_manager": "한국투자증권(주)",
+  "supports": [
+   {
+    "company": "한국투자증권",
+    "detail": "한국투자증권㈜의 사모사채 인수 및 자금보충의무"
+   }
+  ],
+  "deal_type": "대출채권 유동화",
+  "asset": null,
+  "obligor": null
+ },
+ "한기평:IZQdcln0BaM1d3P.N5236CkYnl.KSUWHLDhrO67p.Ew=": {
+  "schedule": [
+   {
+    "series": "제1회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2026-12-23",
+    "maturity": "2027-02-23",
+    "grade": "A1"
+   },
+   {
+    "series": "제2회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2027-02-23",
+    "maturity": "2027-05-21",
+    "grade": "A1"
+   },
+   {
+    "series": "제3회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2027-05-21",
+    "maturity": "2027-08-20",
+    "grade": "A1"
+   },
+   {
+    "series": "제4회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2027-08-20",
+    "maturity": "2027-11-19",
+    "grade": "A1"
+   },
+   {
+    "series": "제5회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2027-11-19",
+    "maturity": "2028-02-18",
+    "grade": "A1"
+   },
+   {
+    "series": "제6회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2028-02-18",
+    "maturity": "2028-05-18",
+    "grade": "A1"
+   },
+   {
+    "series": "제7회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2028-05-18",
+    "maturity": "2028-08-18",
+    "grade": "A1"
+   },
+   {
+    "series": "제8회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2028-08-18",
+    "maturity": "2028-11-17",
+    "grade": "A1"
+   },
+   {
+    "series": "제9회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2028-11-17",
+    "maturity": "2029-02-16",
+    "grade": "A1"
+   },
+   {
+    "series": "제10회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2029-02-16",
+    "maturity": "2029-05-16",
+    "grade": "A1"
+   },
+   {
+    "series": "제11회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2029-05-16",
+    "maturity": "2029-08-16",
+    "grade": "A1"
+   },
+   {
+    "series": "제12회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2029-08-16",
+    "maturity": "2029-11-16",
+    "grade": "A1"
+   },
+   {
+    "series": "제13회",
+    "kind": "ABSTB",
+    "amount": 1421.0,
+    "issue": "2029-11-16",
+    "maturity": "2029-12-24",
+    "grade": "A1"
+   }
+  ],
+  "arranger": "키움증권(주)",
+  "asset_manager": "키움증권(주)",
+  "supports": [
+   {
+    "company": "키움증권",
+    "detail": "키움증권㈜의 신용공여사채 인수확약"
+   }
+  ],
+  "deal_type": "주식 유동화",
+  "asset": null,
+  "obligor": null
  }
 }
