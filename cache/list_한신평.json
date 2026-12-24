@@ -43,6 +43,27 @@
  },
  {
   "agency": "한신평",
+  "spc": "루크로스제십일차",
+  "kind": "ABCP",
+  "eval_type": "본",
+  "grade": "A1",
+  "eval_date": "2026-12-23",
+  "series": "1",
+  "issue_date": null,
+  "maturity": null,
+  "amount": 2450.0,
+  "ref": null,
+  "doc": {
+   "agency": "한신평",
+   "id": "rs20261224-1.pdf",
+   "menuCd": "R8",
+   "gubun": "2",
+   "title": "루크로스제십일차",
+   "writedate": "20261223"
+  }
+ },
+ {
+  "agency": "한신평",
   "spc": "에스디비제사차",
   "kind": "ABSTB",
   "eval_type": "수시",
@@ -85,6 +106,27 @@
  },
  {
   "agency": "한신평",
+  "spc": "에이블원제일차",
+  "kind": "ABSTB",
+  "eval_type": "본",
+  "grade": "A2",
+  "eval_date": "2026-12-23",
+  "series": "2",
+  "issue_date": null,
+  "maturity": null,
+  "amount": 283.0,
+  "ref": null,
+  "doc": {
+   "agency": "한신평",
+   "id": "rs20261224-3.pdf",
+   "menuCd": "R8",
+   "gubun": "2",
+   "title": "에이블원제일차",
+   "writedate": "20261223"
+  }
+ },
+ {
+  "agency": "한신평",
   "spc": "엔투비전제일차",
   "kind": "ABSTB",
   "eval_type": "본",
@@ -98,27 +140,6 @@
   "doc": {
    "agency": "한신평",
    "id": "rs20261223-43.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "엔투비전제일차",
-   "writedate": "20261223"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "엔투비전제일차",
-  "kind": "ABSTB",
-  "eval_type": "수시",
-  "grade": "WR",
-  "eval_date": "2026-12-23",
-  "series": "8",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 1000.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20261223-44.pdf",
    "menuCd": "R8",
    "gubun": "2",
    "title": "엔투비전제일차",
@@ -206,6 +227,27 @@
    "menuCd": "R8",
    "gubun": "2",
    "title": "우리지엔씨제일차",
+   "writedate": "20261223"
+  }
+ },
+ {
+  "agency": "한신평",
+  "spc": "트리플에스핑",
+  "kind": "ABCP",
+  "eval_type": "본",
+  "grade": "A1",
+  "eval_date": "2026-12-23",
+  "series": "9",
+  "issue_date": null,
+  "maturity": null,
+  "amount": 1500.0,
+  "ref": null,
+  "doc": {
+   "agency": "한신평",
+   "id": "rs20261224-5.pdf",
+   "menuCd": "R8",
+   "gubun": "2",
+   "title": "트리플에스핑",
    "writedate": "20261223"
   }
  },
@@ -332,48 +374,6 @@
    "menuCd": "R8",
    "gubun": "2",
    "title": "마이다스제십일차",
-   "writedate": "20261222"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "시온제일차",
-  "kind": "ABSTB",
-  "eval_type": "본",
-  "grade": "A1",
-  "eval_date": "2026-12-22",
-  "series": "1",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 100.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20261222-70.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "시온제일차",
-   "writedate": "20261222"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "에스에프어브로드제칠차",
-  "kind": "ABSTB",
-  "eval_type": "본",
-  "grade": "A1",
-  "eval_date": "2026-12-22",
-  "series": "1",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 100.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20261222-63.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "에스에프어브로드제칠차",
    "writedate": "20261222"
   }
  },
@@ -10438,27 +10438,6 @@
  },
  {
   "agency": "한신평",
-  "spc": "엔투비전제일차",
-  "kind": "ABSTB",
-  "eval_type": "본",
-  "grade": "A1",
-  "eval_date": "2026-11-04",
-  "series": "8",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 1000.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20261104-4.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "엔투비전제일차",
-   "writedate": "20261104"
-  }
- },
- {
-  "agency": "한신평",
   "spc": "와이케이에너지제일차",
   "kind": "ABSTB",
   "eval_type": "본",
@@ -12480,7 +12459,7 @@
   "eval_type": "정기",
   "grade": "A1",
   "eval_date": "2026-10-27",
-  "series": "9",
+  "series": "18",
   "issue_date": null,
   "maturity": null,
   "amount": 205.7,
@@ -17746,27 +17725,6 @@
  },
  {
   "agency": "한신평",
-  "spc": "엘씨갈현제일차",
-  "kind": "ABSTB",
-  "eval_type": "본",
-  "grade": "A2",
-  "eval_date": "2026-09-23",
-  "series": "26",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 100.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20260923-5.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "엘씨갈현제일차",
-   "writedate": "20260923"
-  }
- },
- {
-  "agency": "한신평",
   "spc": "윈디가산제이차",
   "kind": "ABCP",
   "eval_type": "본",
@@ -17846,27 +17804,6 @@
    "menuCd": "R8",
    "gubun": "2",
    "title": "케이비이글스제이차",
-   "writedate": "20260923"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "케이에이치엘제이십칠차",
-  "kind": "ABSTB",
-  "eval_type": "본",
-  "grade": "A2+",
-  "eval_date": "2026-09-23",
-  "series": "2-1",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 977.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20260923-10.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "케이에이치엘제이십칠차",
    "writedate": "20260923"
   }
  },
@@ -22383,48 +22320,6 @@
    "gubun": "2",
    "title": "퀸텀이머전제사차",
    "writedate": "20260826"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "오에스알제일차",
-  "kind": "ABCP",
-  "eval_type": "본",
-  "grade": "A2+",
-  "eval_date": "2026-08-25",
-  "series": "3",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 103.0,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20260825-5.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "오에스알제일차",
-   "writedate": "20260825"
-  }
- },
- {
-  "agency": "한신평",
-  "spc": "하나희망제1차",
-  "kind": "ABCP",
-  "eval_type": "본",
-  "grade": "A1",
-  "eval_date": "2026-08-25",
-  "series": "3-3",
-  "issue_date": null,
-  "maturity": null,
-  "amount": 3.94,
-  "ref": null,
-  "doc": {
-   "agency": "한신평",
-   "id": "rs20260825-10.pdf",
-   "menuCd": "R8",
-   "gubun": "2",
-   "title": "하나희망제1차",
-   "writedate": "20260825"
   }
  }
 ]
