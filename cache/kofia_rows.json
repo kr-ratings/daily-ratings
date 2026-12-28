@@ -265,12 +265,6 @@
   "trade_date": "2026-11-30",
   "source": "직접매입(할인)"
  },
- "ABCP|하나스파크제이차|2026-11-30": {
-  "status": "matched",
-  "rate": 4.08,
-  "trade_date": "2026-11-30",
-  "source": "직접매입(할인)"
- },
  "ABSTB|모니모동탄제일차|2026-11-30": {
   "status": "matched",
   "rate": 3.75,
@@ -299,13 +293,6 @@
  "ABSTB|파시온황금제이차|2026-11-30": {
   "status": "matched",
   "rate": 4.3,
-  "trade_date": "2026-11-30",
-  "source": "매출",
-  "pf": true
- },
- "ABSTB|에스크레딧솔루션제칠차|2026-11-30": {
-  "status": "matched",
-  "rate": 4.2,
   "trade_date": "2026-11-30",
   "source": "매출",
   "pf": true
@@ -4025,7 +4012,7 @@
  },
  "ABSTB|스테디에셋제일차|2026-12-26": {
   "status": "pending",
-  "pf": false
+  "pf": true
  },
  "ABCP|케이비더블유제일차|2026-12-26": {
   "status": "pending"
@@ -4046,8 +4033,11 @@
   "status": "pending"
  },
  "ABSTB|아이스워터빌리지|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|아산동산제일차|2026-12-27": {
   "status": "pending",
@@ -4058,8 +4048,11 @@
   "pf": false
  },
  "ABSTB|제이온지금|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 5.101,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|그레이트더블에스제일차|2026-12-27": {
   "status": "pending",
@@ -4078,15 +4071,18 @@
   "pf": false
  },
  "ABSTB|티아이청담|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.23,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABCP|리치게이트남서울|2026-12-27": {
   "status": "pending"
  },
  "ABSTB|마이에스해운대|2026-12-26": {
   "status": "pending",
-  "pf": false
+  "pf": true
  },
  "ABCP|케이비상인천제일차|2026-12-27": {
   "status": "pending"
@@ -4115,11 +4111,17 @@
   "pf": false
  },
  "ABSTB|그린이노베이션제이차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.05,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|유진주피터제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.25,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|케이더블유투금제십이차|2026-12-28": {
@@ -4127,12 +4129,18 @@
   "pf": false
  },
  "ABSTB|목동랜드마크제이차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.175,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|비티비상동제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABCP|에스프로젝트올영|2026-12-27": {
   "status": "pending"
@@ -4145,71 +4153,85 @@
   "status": "pending"
  },
  "ABSTB|디이에프베타제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
- },
- "ABSTB|에프엔온수제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
- },
- "ABSTB|보일러제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
- },
- "ABSTB|웜워터제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
- },
- "ABSTB|뉴스타온수제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.1,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|포어해운대제일차|2026-12-26": {
   "status": "pending",
-  "pf": false
+  "pf": true
  },
  "ABSTB|랜딩해운대제일차|2026-12-26": {
   "status": "pending",
-  "pf": false
+  "pf": true
  },
  "ABSTB|브로스베타제일차|2026-12-26": {
   "status": "pending",
-  "pf": false
+  "pf": true
  },
  "ABSTB|제이더블유헌인제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABCP|에이치지제일차|2026-12-26": {
   "status": "pending"
  },
  "ABCP|우리대신제일차|2026-12-28": {
-  "status": "pending"
+  "status": "matched",
+  "rate": 4.01,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
  },
  "ABSTB|디파짓방배제이차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.45,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|그린플레이트제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 5.2,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|글로벌모빌리티제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 5.4,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABCP|블루웰스에이치제일차|2026-12-28": {
-  "status": "pending"
+  "status": "matched",
+  "rate": 6.2,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
  },
  "ABCP|우리더블에스제일차|2026-12-28": {
-  "status": "pending"
+  "status": "matched",
+  "rate": 4.05,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
  },
  "ABSTB|에이치씨디제삼차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.13,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|키움크로쓰제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.55,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABCP|케이비밸류제일차|2026-12-27": {
@@ -4227,48 +4249,129 @@
   "pf": false
  },
  "ABSTB|랜딩해운대제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABCP|위비센트럴제일차|2026-12-28": {
-  "status": "pending"
+  "status": "matched",
+  "rate": 4.3,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
  },
  "ABSTB|포어해운대제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|키스플러스제삼십오차|2026-12-28": {
   "status": "pending",
   "pf": false
  },
  "ABSTB|에프엔연동제일차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABCP|케이비아이콘제일차|2026-12-28": {
-  "status": "pending"
+  "status": "matched",
+  "rate": 4.07,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
  },
  "ABSTB|케이에이치엘제십차|2026-12-28": {
   "status": "pending",
   "pf": false
  },
  "ABSTB|디알제이십삼차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.16,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|르네상스지엠제구차|2026-12-28": {
-  "status": "pending",
-  "pf": false
+  "status": "matched",
+  "rate": 4.15,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
  },
  "ABSTB|아프로에스제일차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.199,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|키스비케이제십사차|2026-12-28": {
-  "status": "pending",
+  "status": "matched",
+  "rate": 4.1,
+  "trade_date": "2026-12-28",
+  "source": "매출",
   "pf": false
  },
  "ABSTB|키스플러스제사십육차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.05,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": false
+ },
+ "ABSTB|세븐스타즈알이에프제삼차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.4,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": true
+ },
+ "ABSTB|뉴마레제십차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.1,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": false
+ },
+ "ABSTB|드래곤즈제십사차|2026-12-28": {
+  "status": "matched",
+  "rate": 3.6,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": false
+ },
+ "ABSTB|드래곤즈제십오차|2026-12-28": {
+  "status": "matched",
+  "rate": 3.55,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": false
+ },
+ "ABCP|리에스제구차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.7,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
+ },
+ "ABSTB|봉개동제구차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.4,
+  "trade_date": "2026-12-28",
+  "source": "매출",
+  "pf": false
+ },
+ "ABCP|봉개동제구차|2026-12-28": {
+  "status": "matched",
+  "rate": 4.7,
+  "trade_date": "2026-12-28",
+  "source": "직접매입(할인)"
+ },
+ "ABSTB|에스유제일차|2026-12-28": {
   "status": "pending",
   "pf": false
  }

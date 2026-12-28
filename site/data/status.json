@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 12:13",
+ "generated": "2026-12-28 18:13",
  "eval_window": [
   "2026-08-30",
   "2026-12-28"
@@ -11,7 +11,7 @@
  "sources": {
   "ECOS": {
    "ok": true,
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "key": "sample"
   },
   "NICE": {
@@ -20,17 +20,17 @@
    "fallback_rows": 5512
   },
   "한신평": {
-   "ok": true,
-   "rows": 1036
+   "ok": false,
+   "error": "HTTPError: 504 Server Error: Gateway Timeout for url: https://www.kisrating.com/ratings/hot_disclosure.do",
+   "fallback_rows": 1036
   },
   "한기평": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)",
-   "fallback_rows": 1551
+   "ok": true,
+   "rows": 1504
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1628,
+   "docs": 1623,
    "missing": 32,
    "kr_blocked": false
   },
@@ -38,7 +38,7 @@
    "ok": true,
    "errors": [],
    "kr_rows": 381,
-   "matched": 491
+   "matched": 523
   }
  }
 }
