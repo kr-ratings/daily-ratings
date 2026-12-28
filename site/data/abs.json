@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 18:13",
+ "generated": "2026-12-28 20:09",
  "eval_window": [
   "2026-08-30",
   "2026-12-28"
@@ -1242,6 +1242,48 @@
    }
   },
   {
+   "spc": "스마트연동제일차",
+   "kind": "ABCP",
+   "series": "제4회차",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
+    }
+   ],
+   "agencies": [
+    "한신평"
+   ],
+   "issue_date": "2026-12-28",
+   "maturity": "2027-06-28",
+   "days": 182,
+   "amount": 300.0,
+   "arranger": "메리츠증권",
+   "asset_manager": "메리츠증권",
+   "supports": [
+    {
+     "company": "메리츠증권",
+     "summary": "매입확약",
+     "detail": "메리츠증권(주)의 사모사채 매입확약"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "PF Loan",
+   "detail_source": "한신평",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-15.pdf&fileTitle=%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%97%B0%EB%8F%99%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261228"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
    "spc": "세븐스타즈알이에프제삼차",
    "kind": "ABSTB",
    "series": "제15회",
@@ -1251,10 +1293,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-23"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-01-18",
@@ -1277,6 +1325,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=u44hO.Fm2I5qLuXUjEIeoaz12AWHnDdVdEikP4Uv0Tc%3D&encSvcSeqNo=scNW3NpjS.RsYu0kZw5S0Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=235918&compNm=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-3.pdf&fileTitle=%EC%84%B8%EB%B8%90%EC%8A%A4%ED%83%80%EC%A6%88%EC%95%8C%EC%9D%B4%EC%97%90%ED%94%84%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1557,10 +1609,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-12-09",
@@ -1588,6 +1646,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=AyKyqYBBmq2dhu0gVZsqrEpfDm9p6yQlF7%40IbjsHY8U%3D&encSvcSeqNo=KRNtBOTiTX4nE8zRjD3j9g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240980&compNm=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-6.pdf&fileTitle=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1606,10 +1668,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-09-23",
@@ -1637,6 +1705,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=AyKyqYBBmq2dhu0gVZsqrEpfDm9p6yQlF7%40IbjsHY8U%3D&encSvcSeqNo=KRNtBOTiTX4nE8zRjD3j9g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240980&compNm=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-6.pdf&fileTitle=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1655,10 +1727,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-06-29",
@@ -1686,6 +1764,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=AyKyqYBBmq2dhu0gVZsqrEpfDm9p6yQlF7%40IbjsHY8U%3D&encSvcSeqNo=KRNtBOTiTX4nE8zRjD3j9g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240980&compNm=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-6.pdf&fileTitle=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1704,10 +1786,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-03-26",
@@ -1735,6 +1823,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=AyKyqYBBmq2dhu0gVZsqrEpfDm9p6yQlF7%40IbjsHY8U%3D&encSvcSeqNo=KRNtBOTiTX4nE8zRjD3j9g%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240980&compNm=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-6.pdf&fileTitle=%EB%B4%89%EA%B0%9C%EB%8F%99%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1803,10 +1895,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-12-24",
@@ -1829,6 +1927,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Uh9kHhhxYe6.4Efg07RpsFAtF.xtQquIWQvYxxL5Xi8%3D&encSvcSeqNo=eCpN4GS9FiBKb6TooC7A1Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=237593&compNm=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-17.pdf&fileTitle=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1847,10 +1949,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-06-29",
@@ -1873,6 +1981,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Uh9kHhhxYe6.4Efg07RpsFAtF.xtQquIWQvYxxL5Xi8%3D&encSvcSeqNo=eCpN4GS9FiBKb6TooC7A1Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=237593&compNm=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-17.pdf&fileTitle=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -1891,10 +2003,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-12-24",
@@ -1917,6 +2035,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Uh9kHhhxYe6.4Efg07RpsFAtF.xtQquIWQvYxxL5Xi8%3D&encSvcSeqNo=eCpN4GS9FiBKb6TooC7A1Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=237593&compNm=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-17.pdf&fileTitle=%EB%A6%AC%EC%97%90%EC%8A%A4%EC%A0%9C%EA%B5%AC%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -2378,10 +2500,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-24"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-28",
    "maturity": "2027-03-26",
@@ -2404,6 +2532,10 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=ITJGoJQHB4i46e0lbuui1FgiD0%407%40eUVQ78aW0v3Kjg%3D&encSvcSeqNo=ORh5pP8ztuDx8fudCsC8pg%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=203665&compNm=%EB%89%B4%EB%A7%88%EB%A0%88%EC%A0%9C%EC%8B%AD%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-5.pdf&fileTitle=%EB%89%B4%EB%A7%88%EB%A0%88%EC%A0%9C%EC%8B%AD%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {
@@ -37894,7 +38026,7 @@
     {
      "agency": "한신평",
      "grade": "A1",
-     "eval_date": "2026-11-27"
+     "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
@@ -37925,7 +38057,7 @@
     },
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261127-14.pdf&fileTitle=%ED%94%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%EC%9B%8C%EC%BB%A4%EC%A0%9C%EC%8B%AD%EC%9D%B4%EC%B0%A8&writedate=20261127"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261228-12.pdf&fileTitle=%ED%94%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%EC%9B%8C%EC%BB%A4%EC%A0%9C%EC%8B%AD%EC%9D%B4%EC%B0%A8&writedate=20261228"
     }
    ],
    "kofia": {

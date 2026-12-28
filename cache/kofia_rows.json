@@ -3627,7 +3627,7 @@
  },
  "ABSTB|에스엘티마포제일차|2026-12-23": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABSTB|프로젝트에이치제일차|2026-12-23": {
   "status": "matched",
@@ -3678,7 +3678,7 @@
  },
  "ABSTB|한투신촌제일차|2026-12-23": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABSTB|에이치엠오송제이차|2026-12-23": {
   "status": "matched",
@@ -4012,7 +4012,7 @@
  },
  "ABSTB|스테디에셋제일차|2026-12-26": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABCP|케이비더블유제일차|2026-12-26": {
   "status": "pending"
@@ -4082,7 +4082,7 @@
  },
  "ABSTB|마이에스해운대|2026-12-26": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABCP|케이비상인천제일차|2026-12-27": {
   "status": "pending"
@@ -4161,15 +4161,15 @@
  },
  "ABSTB|포어해운대제일차|2026-12-26": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABSTB|랜딩해운대제일차|2026-12-26": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABSTB|브로스베타제일차|2026-12-26": {
   "status": "pending",
-  "pf": true
+  "pf": false
  },
  "ABSTB|제이더블유헌인제일차|2026-12-28": {
   "status": "matched",
@@ -4374,5 +4374,8 @@
  "ABSTB|에스유제일차|2026-12-28": {
   "status": "pending",
   "pf": false
+ },
+ "ABCP|스마트연동제일차|2026-12-28": {
+  "status": "pending"
  }
 }
