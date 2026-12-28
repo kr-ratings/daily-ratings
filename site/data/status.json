@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25 19:11",
+ "generated": "2026-12-28 12:13",
  "eval_window": [
-  "2026-08-27",
-  "2026-12-25"
+  "2026-08-30",
+  "2026-12-28"
  ],
  "issue_window": [
-  "2026-11-25",
-  "2026-12-25"
+  "2026-11-28",
+  "2026-12-28"
  ],
  "sources": {
   "ECOS": {
@@ -16,28 +16,29 @@
   },
   "NICE": {
    "ok": false,
-   "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/dayRatingNews.do?today=2026-12-25&secuTyp=ABS&strDate=2026-08-27&endDate=2026-12-25",
+   "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/dayRatingNews.do?today=2026-12-28&secuTyp=ABS&strDate=2026-08-30&endDate=2026-12-28",
    "fallback_rows": 5512
   },
   "한신평": {
    "ok": true,
-   "rows": 1065
+   "rows": 1036
   },
   "한기평": {
-   "ok": true,
-   "rows": 1551
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)",
+   "fallback_rows": 1551
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1684,
-   "missing": 36,
+   "docs": 1628,
+   "missing": 32,
    "kr_blocked": false
   },
   "KOFIA": {
    "ok": true,
    "errors": [],
-   "kr_rows": 466,
-   "matched": 595
+   "kr_rows": 381,
+   "matched": 491
   }
  }
 }
