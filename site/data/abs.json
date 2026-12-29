@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 12:42",
+ "generated": "2026-12-29 18:13",
  "eval_window": [
   "2026-08-31",
   "2026-12-29"
@@ -58,7 +58,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 6.2,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -119,23 +121,40 @@
      "agency": "NICE",
      "grade": "A1",
      "eval_date": "2026-12-29"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "NICE"
+    "NICE",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-06-07",
    "days": 160,
    "amount": 476.47,
    "arranger": "메리츠증권",
-   "asset_manager": null,
-   "supports": [],
-   "pf": "일반",
-   "deal_type": null,
-   "asset": "대출채권",
+   "asset_manager": "메리츠증권",
+   "supports": [
+    {
+     "company": "메리츠증권",
+     "summary": "매입확약·신용공여",
+     "detail": "메리츠증권(주)의 사모사채(신용공여사채) 매입확약"
+    }
+   ],
+   "pf": "PF",
+   "deal_type": "PF Loan 유동화",
+   "asset": "참가계약에 따라 보유하는 제반 권리",
    "detail_source": "NICE",
-   "reports": [],
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-10.pdf&fileTitle=%ED%8F%AC%EC%8A%A4%EC%95%84%ED%8B%B0%EB%93%9C%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261229"
+    }
+   ],
    "kofia": {
     "status": "pending"
    }
@@ -150,23 +169,40 @@
      "agency": "NICE",
      "grade": "A1",
      "eval_date": "2026-12-29"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "NICE"
+    "NICE",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-03-29",
    "days": 90,
    "amount": 301.0,
-   "arranger": null,
-   "asset_manager": null,
-   "supports": [],
+   "arranger": "삼성증권",
+   "asset_manager": "삼성증권",
+   "supports": [
+    {
+     "company": "삼성증권",
+     "summary": "매입확약",
+     "detail": "삼성증권(주)의 사모사채 매입확약"
+    }
+   ],
    "pf": "일반",
-   "deal_type": null,
-   "asset": null,
+   "deal_type": "CDO",
+   "asset": "신종자본증권",
    "detail_source": "NICE",
-   "reports": [],
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-1.pdf&fileTitle=%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%81%AC%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261229"
+    }
+   ],
    "kofia": {
     "status": "pending"
    }
@@ -220,6 +256,60 @@
    }
   },
   {
+   "spc": "타이거아이즈제삼차",
+   "kind": "ABSTB",
+   "series": "제33회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-29",
+   "maturity": "2027-03-29",
+   "days": 90,
+   "amount": 704.0,
+   "arranger": "신한은행",
+   "asset_manager": "신한은행",
+   "supports": [
+    {
+     "company": "신한은행",
+     "summary": "신용공여",
+     "detail": "㈜신한은행의 유동성공여약정(40억원 한도)"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "대출채권 유동화",
+   "asset": "대출채권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=hq4m2PHlutahfJna7tcQZwkvSKykSseiiI8kXjtPUic%3D&encSvcSeqNo=EBKR7rwLz6arGTPKW.vxtw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=812809&compNm=%ED%83%80%EC%9D%B4%EA%B1%B0%EC%95%84%EC%9D%B4%EC%A6%88%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-15.pdf&fileTitle=%ED%83%80%EC%9D%B4%EA%B1%B0%EC%95%84%EC%9D%B4%EC%A6%88%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261229"
+    }
+   ],
+   "kofia": {
+    "rate": 3.95,
+    "trade_date": "2026-12-29",
+    "source": "매출"
+   }
+  },
+  {
    "spc": "키스에스에프제오십사차",
    "kind": "ABSTB",
    "series": "제2회",
@@ -268,7 +358,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.05,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -320,7 +412,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.1,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -362,7 +456,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.05,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -456,7 +552,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.14,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -508,7 +606,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -560,7 +660,97 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-29",
+    "source": "매출"
+   }
+  },
+  {
+   "spc": "제일사랑제8차",
+   "kind": "ABSTB",
+   "series": "제3-2회차",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    },
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "NICE",
+    "한기평"
+   ],
+   "issue_date": "2026-12-29",
+   "maturity": "2027-01-07",
+   "days": 9,
+   "amount": 690.0,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=zTE9aESv2sVcdyr69xL9lkiBU49Jb.29Xt6V1jHo4Vo%3D&encSvcSeqNo=THGMao1o96ktWHcXjtgkeQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222085&compNm=%EC%A0%9C%EC%9D%BC%EC%82%AC%EB%9E%91%EC%A0%9C8%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "rate": 3.62,
+    "trade_date": "2026-12-29",
+    "source": "매출"
+   }
+  },
+  {
+   "spc": "제일사랑제8차",
+   "kind": "ABSTB",
+   "series": "제3-1회차",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    },
+    {
+     "agency": "한기평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "NICE",
+    "한기평"
+   ],
+   "issue_date": "2026-12-29",
+   "maturity": "2027-01-05",
+   "days": 7,
+   "amount": 2370.0,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=zTE9aESv2sVcdyr69xL9lkiBU49Jb.29Xt6V1jHo4Vo%3D&encSvcSeqNo=THGMao1o96ktWHcXjtgkeQ%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=222085&compNm=%EC%A0%9C%EC%9D%BC%EC%82%AC%EB%9E%91%EC%A0%9C8%EC%B0%A8%28%EC%A3%BC%29"
+    }
+   ],
+   "kofia": {
+    "rate": 3.62,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -664,7 +854,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.295,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -716,7 +908,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -768,7 +962,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.15,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -781,10 +977,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-06-29",
@@ -807,10 +1009,16 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=il9vwtiZ3TFBkHgka.kZAVez8vsb8PNv.jSGQNr8Pe4%3D&encSvcSeqNo=MAmRkpjvWyA5cbdgtIV61Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240200&compNm=%EC%9C%84%EB%93%9C%EC%A7%80%EC%97%A0%EC%A0%9C%EC%82%AC%EC%8B%AD%EC%98%A4%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-41.pdf&fileTitle=%EC%9C%84%EB%93%9C%EC%A7%80%EC%97%A0%EC%A0%9C%EC%82%AC%EC%8B%AD%EC%98%A4%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.3,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -823,10 +1031,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-06-29",
@@ -849,10 +1063,16 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=il9vwtiZ3TFBkHgka.kZAVez8vsb8PNv.jSGQNr8Pe4%3D&encSvcSeqNo=MAmRkpjvWyA5cbdgtIV61Q%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240200&compNm=%EC%9C%84%EB%93%9C%EC%A7%80%EC%97%A0%EC%A0%9C%EC%82%AC%EC%8B%AD%EC%98%A4%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-41.pdf&fileTitle=%EC%9C%84%EB%93%9C%EC%A7%80%EC%97%A0%EC%A0%9C%EC%82%AC%EC%8B%AD%EC%98%A4%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.3,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -862,12 +1082,18 @@
    "grade": "A1",
    "ratings": [
     {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-28"
+    },
+    {
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
     }
    ],
    "agencies": [
+    "NICE",
     "한기평"
    ],
    "issue_date": "2026-12-29",
@@ -886,7 +1112,7 @@
    "pf": "일반",
    "deal_type": "대출채권 유동화",
    "asset": "자산유동화대출채권",
-   "detail_source": "한기평",
+   "detail_source": "NICE",
    "reports": [
     {
      "agency": "한기평",
@@ -907,10 +1133,16 @@
      "agency": "한기평",
      "grade": "A2-",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A2-",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-03-30",
@@ -918,19 +1150,31 @@
    "amount": 50.0,
    "arranger": "유안타증권",
    "asset_manager": "유안타증권",
-   "supports": [],
+   "supports": [
+    {
+     "company": "에스지씨에너지",
+     "summary": "사모사채 인수확약·자금보충·채무인수",
+     "detail": "에스지씨에너지(주) 등의 SPC에 대한 자금보충 및 미이행시 기초자산에 대한 채무인수 의무"
+    }
+   ],
    "pf": "PF",
    "deal_type": "PF Loan 유동화",
-   "asset": "대출채권",
+   "asset": "PF Loan",
    "detail_source": "한기평",
    "reports": [
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=hFdxqN7Pru8jctRuCzoM9pYpHiaaFaepupYZFzmP.%40U%3D&encSvcSeqNo=4FTIU%40PIUGVjImIXeG4kVw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240974&compNm=%EC%99%80%EC%9D%B4%EC%BC%80%EC%9D%B4%EC%B9%B4%EB%A9%9C%EC%A0%9C%ED%8C%94%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-9.pdf&fileTitle=%EC%99%80%EC%9D%B4%EC%BC%80%EC%9D%B4%EC%B9%B4%EB%A9%9C%EC%A0%9C%ED%8C%94%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 6.3,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1033,21 +1277,69 @@
      "agency": "NICE",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "NICE"
+    "NICE",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2026-12-31",
    "days": 2,
    "amount": 200.0,
    "arranger": "한국투자증권",
+   "asset_manager": "한국투자증권",
+   "supports": [
+    {
+     "company": "한국투자증권",
+     "summary": "사모사채 인수확약·매입확약·자금보충",
+     "detail": "한국투자증권(주)의 대출채권 매입확약, 사모사채 인수확약, 자금보충 의무"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "대출채권 유동화",
+   "asset": "대출채권",
+   "detail_source": "NICE",
+   "reports": [
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-8.pdf&fileTitle=%EC%97%A0%EC%97%90%EC%8A%A4%ED%8B%B0%EC%BC%80%EC%9D%B4%EC%A0%9C%EC%9D%B4%EC%B0%A8&writedate=20261229"
+    }
+   ],
+   "kofia": {
+    "status": "pending"
+   }
+  },
+  {
+   "spc": "엠에스도미노제일차",
+   "kind": "ABSTB",
+   "series": "제19회차",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-29",
+   "maturity": "2027-03-29",
+   "days": 90,
+   "amount": 190.0,
+   "arranger": null,
    "asset_manager": null,
    "supports": [],
    "pf": "일반",
    "deal_type": null,
-   "asset": "대출채권",
+   "asset": null,
    "detail_source": "NICE",
    "reports": [],
    "kofia": {
@@ -1145,7 +1437,63 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.09,
+    "trade_date": "2026-12-29",
+    "source": "매출"
+   }
+  },
+  {
+   "spc": "에이블원제일차",
+   "kind": "ABCP",
+   "series": "제3회",
+   "grade": "A2",
+   "ratings": [
+    {
+     "agency": "한기평",
+     "grade": "A2",
+     "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A2",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "한기평",
+    "한신평"
+   ],
+   "issue_date": "2026-12-29",
+   "maturity": "2027-06-29",
+   "days": 182,
+   "amount": 307.0,
+   "arranger": "교보증권",
+   "asset_manager": "교보증권",
+   "supports": [
+    {
+     "company": "신한카드",
+     "summary": "카드대금 참가",
+     "detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+    }
+   ],
+   "pf": "일반",
+   "deal_type": "카드대금채권 유동화",
+   "asset": "카드대금채권 참가계약에 따른 참가권",
+   "detail_source": "한기평",
+   "reports": [
+    {
+     "agency": "한기평",
+     "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=EFpXLZPD2N900irzK9bs2GtVUtKTlQr7P7YKEQbf74s%3D&encSvcSeqNo=gv9OIKVbglXFjZdhOsiKpw%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240673&compNm=%EC%97%90%EC%9D%B4%EB%B8%94%EC%9B%90%EC%A0%9C%EC%9D%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-27.pdf&fileTitle=%EC%97%90%EC%9D%B4%EB%B8%94%EC%9B%90%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261229"
+    }
+   ],
+   "kofia": {
+    "rate": 4.58,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1245,7 +1593,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.16,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -1581,7 +1931,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.16,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -1594,10 +1946,16 @@
      "agency": "한기평",
      "grade": "A2",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A2",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-06-07",
@@ -1620,10 +1978,16 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=.5jKcODgXj6NbiysGlDgvL4MLakNY8Xle1iVZS47XKs%3D&encSvcSeqNo=keUGaDvgkVs3u8zBG1MMTA%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=240447&compNm=%EB%94%94%EC%95%8C%EC%A0%9C%EC%9D%B4%EC%8B%AD%EC%9D%B4%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-3.pdf&fileTitle=%EB%94%94%EC%95%8C%EC%A0%9C%EC%9D%B4%EC%8B%AD%EC%9D%B4%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 5.23,
+    "trade_date": "2026-12-29",
+    "source": "직접매입(할인)"
    }
   },
   {
@@ -1667,10 +2031,16 @@
      "agency": "한기평",
      "grade": "A1",
      "eval_date": "2026-12-28"
+    },
+    {
+     "agency": "한신평",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
-    "한기평"
+    "한기평",
+    "한신평"
    ],
    "issue_date": "2026-12-29",
    "maturity": "2027-03-29",
@@ -1693,10 +2063,16 @@
     {
      "agency": "한기평",
      "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?encFileNm=Jv4.fBaemVVr%40uM8sJSNnEts4zxKeqolMycrPn31f.U%3D&encSvcSeqNo=2p4yNdenygyDKu6C5j6Pyg%3D%3D&evalNo=1&rptNo=03&fileName=&compCd=239103&compNm=%EB%8D%94%EC%97%90%EC%9D%B4%EC%B9%98%EC%98%A8%EC%A0%9C%EC%82%BC%EC%B0%A8%28%EC%A3%BC%29"
+    },
+    {
+     "agency": "한신평",
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-5.pdf&fileTitle=%EB%8D%94%EC%97%90%EC%9D%B4%EC%B9%98%EC%98%A8%EC%A0%9C%EC%82%BC%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.2,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -1796,7 +2172,9 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "rate": 4.1,
+    "trade_date": "2026-12-29",
+    "source": "매출"
    }
   },
   {
@@ -6527,7 +6905,7 @@
     {
      "agency": "한신평",
      "grade": "A2",
-     "eval_date": "2026-12-23"
+     "eval_date": "2026-12-29"
     }
    ],
    "agencies": [
@@ -6558,7 +6936,7 @@
     },
     {
      "agency": "한신평",
-     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261224-3.pdf&fileTitle=%EC%97%90%EC%9D%B4%EB%B8%94%EC%9B%90%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261223"
+     "url": "https://www.kisrating.com/fileDown.do?menuCd=R8&gubun=2&fileName=rs20261229-27.pdf&fileTitle=%EC%97%90%EC%9D%B4%EB%B8%94%EC%9B%90%EC%A0%9C%EC%9D%BC%EC%B0%A8&writedate=20261229"
     }
    ],
    "kofia": {
@@ -14101,6 +14479,37 @@
     "rate": 4.1,
     "trade_date": "2026-12-18",
     "source": "직접매입(할인)"
+   }
+  },
+  {
+   "spc": "체리블라썸제삼차",
+   "kind": "ABSTB",
+   "series": "제6회",
+   "grade": "A1",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "A1",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-12-18",
+   "maturity": "2027-03-18",
+   "days": 90,
+   "amount": 51.0,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [],
+   "kofia": {
+    "status": "none"
    }
   },
   {
@@ -40234,7 +40643,7 @@
     }
    ],
    "kofia": {
-    "status": "pending"
+    "status": "none"
    }
   },
   {
@@ -44972,6 +45381,37 @@
     "rate": 4.15,
     "trade_date": "2026-11-30",
     "source": "매출"
+   }
+  },
+  {
+   "spc": "빅시너지제일차",
+   "kind": "ABSTB",
+   "series": "제18회차",
+   "grade": "취소",
+   "ratings": [
+    {
+     "agency": "NICE",
+     "grade": "취소",
+     "eval_date": "2026-12-29"
+    }
+   ],
+   "agencies": [
+    "NICE"
+   ],
+   "issue_date": "2026-11-30",
+   "maturity": "2026-12-30",
+   "days": 30,
+   "amount": 27.5,
+   "arranger": null,
+   "asset_manager": null,
+   "supports": [],
+   "pf": "일반",
+   "deal_type": null,
+   "asset": null,
+   "detail_source": "NICE",
+   "reports": [],
+   "kofia": {
+    "status": "none"
    }
   },
   {
