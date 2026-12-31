@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 12:13",
+ "generated": "2026-12-31 18:13",
  "eval_window": [
   "2026-09-02",
   "2026-12-31"
@@ -11,7 +11,7 @@
  "sources": {
   "ECOS": {
    "ok": true,
-   "asof": "2026-12-30",
+   "asof": "2026-12-31",
    "key": "sample"
   },
   "NICE": {
@@ -21,15 +21,15 @@
   },
   "한신평": {
    "ok": true,
-   "rows": 1036
+   "rows": 1053
   },
   "한기평": {
    "ok": true,
-   "rows": 1489
+   "rows": 1492
   },
   "평가의견서": {
    "ok": false,
-   "docs": 1604,
+   "docs": 1622,
    "missing": 17,
    "kr_blocked": false
   },
@@ -37,7 +37,7 @@
    "ok": true,
    "errors": [],
    "kr_rows": 485,
-   "matched": 479
+   "matched": 484
   }
  }
 }
